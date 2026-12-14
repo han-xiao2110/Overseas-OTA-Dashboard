@@ -12,13 +12,13 @@
         "primary_document": "xslF345X06/wk-form4_1796422389.xml",
         "report_date": "2026-12-04",
         "file_description": "FORM 4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-04",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000154904126000005/wk-form4_1796422389.xml",
         "summary": "Dzielak Robert J（首席法务官兼公司秘书）于2026-12-04申报EXPE股票变动：出售3,506股普通股（申报价255.00美元/股），交易后直接持有105,714股。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -54,13 +54,13 @@
         "primary_document": "xslF345X06/wk-form4_1796333966.xml",
         "report_date": "2026-12-02",
         "file_description": "FORM 4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000153026726000005/wk-form4_1796333966.xml",
         "summary": "Soliday Lance A（首席会计官）于2026-12-02申报EXPE股票变动：出售1,477股普通股（申报价255.08美元/股），交易后直接持有11,265股；赠与468股普通股。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -96,13 +96,13 @@
         "primary_document": "xslF345X06/ownership.xml",
         "report_date": "2026-12-01",
         "file_description": "4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/ownership.xml",
         "summary": "Chesky Brian（首席执行官、董事、10%以上股东）于2026-12-01申报ABNB股票变动：转换取得173,079股A类普通股；出售242,310股A类普通股（申报价178.83–185.18美元/股），交易后直接持有10,259,375股。文件标注交易依据10b5-1计划执行。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "ABNB",
@@ -138,13 +138,13 @@
         "primary_document": "xsl144X01/primary_doc.xml",
         "report_date": "",
         "file_description": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000195004726011801/primary_doc.xml",
         "summary": "LANCE SOLIDAY（高管）拟于2026-12-02出售1,477股Common，申报总市值约37.7万美元，经纪商为Morgan Stanley Smith Barney LLC Executive Financial Services。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -179,13 +179,13 @@
         "primary_document": "xsl144X01/primary_doc.xml",
         "report_date": "",
         "file_description": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-01",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1559720/000195917326008470/primary_doc.xml",
         "summary": "Chesky Brian（高管、董事）拟于2026-12-01出售242,310股A类股，申报总市值约4424.3万美元，经纪商为Fidelity Brokerage Services LLC。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "ABNB",
@@ -212,6 +212,124 @@
     ],
     "industry_news": [
       {
+        "date": "2026-12-14",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "人工智能代理可以找到旅行体验，但预订才是难点所在",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHZCVnJZTkYxRnRWRm9vVjFMRm1nLWFLMmZhRGh0cXlwa0YxVmdaV2dseEc4RFhvcGp1akYwT3p2Z3lFLVp5bUxqQ0lTN2VjOVdhNU9tYnNoeWtLVW5GOTVqTFZVLU9Ma3NXelB4RmFfVGlqRXh0alViQ0hmZUp2LUZGSlI1S2FTSGplN0hiTTY?oc=5",
+        "summary": "人工智能代理可以找到旅游体验，但预订才是难点  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关13/重要4/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "AI agents can find travel experiences, but booking them is the hard part",
+        "summary_original": "AI agents can find travel experiences, but booking them is the hard part&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-14",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "旅游业的代理型人工智能分化：正在重塑业务的公司正在拉开差距",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUg0d0ZWaVFQZ2RBbmxqNVBESVRzMjRuMlJSem5udGQ2N1pLdzg4YWlfRmtHWC1HVzl5aHdIc3ZrVzl1cl9RZUJmdmRobnJrSEZRWjN4V1hQZjJKaFdfelF6Nkt2Rkt4eTRyTEctZnVFLVVDTEhHdXA1U0ZJdkkzZHlJVlVxa05ZZ3VacGxfNGUtaEgwRV9qNFZDcnp0OEhmeEt2WDQ4cWI?oc=5",
+        "summary": "旅游业的代理人工智能分化：正在重建的公司正在拉开差距  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关3/重要4/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "Travel’s agentic AI divide: The companies rebuilding are pulling away",
+        "summary_original": "Travel’s agentic AI divide: The companies rebuilding are pulling away&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-14",
+        "source": "Agoda",
+        "category": "industry_news",
+        "title": "foodpanda与Agoda合作，为pandapro订阅会员提供免费VIP钻石级旅行身份和专属酒店折扣",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRkswMk1MbUtwbkYwQ1NsZDBrU09MTHZsTmtsZi01eEs0d0gwY2stVVZ5MUdUNC0zUGFwdk5SMlY0b2t1a1ZFd2wtekYwRl9ubTlaMUJGMktSbERVam9mTncxdkxLUDIxQ2k3bEt3TXR3V25BT29JVE1rS0FRNFlGMzhFX251SXp0Y3dfTW04OEpocE5hV3lUQUctWmxTcGtJRU5iT05fTS03QUIzbGFObHIySHk3blo3NElyNXpQbGxqdFV0cE9Wb3RnREJoTUZiTDJ3TFZ6X0JXWW9LWlBxamwyVQ?oc=5",
+        "summary": "foodpanda合作伙伴Agoda为pandapro订阅会员提供免费VIP钻石级旅行身份和专属酒店折扣  Alvinology",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "partnership",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "topic.hotel",
+          "topic.hotel.ota_direct_exception"
+        ],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关14/重要10/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "cooperation",
+          "core_company"
+        ],
+        "title_original": "foodpanda Partners Agoda to Give pandapro Subscribers Free VIP Diamond Travel Status and Exclusive Hotel Discounts",
+        "summary_original": "foodpanda Partners Agoda to Give pandapro Subscribers Free VIP Diamond Travel Status and Exclusive Hotel Discounts&nbsp;&nbsp;Alvinology",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
         "date": "2026-12-13",
         "source": "KarloBag.eu",
         "category": "industry_news",
@@ -219,7 +337,7 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2FRYngyLUl1d2NESm14YV9kVEswU3pteDNjOF9xaUF6SzFCQ1pvaTRHSlM2NHFHX1NONnlJWHJUS0EtQkJ2bEZyanBoc1E2WTVQQmhzckx5RHR1UGpuX1pWUXVBaGJ2SHJBMEZ1WFRHYWtacmZoVHlGQk90MFozNGhfNmY0VDFfdnBTWTVvVEc4OThfTXYteHVjdENYRENZNkFvU2JFMmlsZHZyVmlidEdfRFBGZnp6?oc=5",
         "summary": "波兰出台新的Airbnb和租赁规则  KarloBag.eu",
         "company": "ABNB",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-13",
         "date_status": "known",
         "entity_id": "ABNB",
@@ -247,7 +365,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -256,7 +374,7 @@
         "title": "达美航空因被指控使用客户资料设定个人票价而被起诉",
         "url": "https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/",
         "summary": "该诉讼的指控未经证实，达美航空断然否认使用个人数据来设定个人票价。 尽管如此，该案仍加剧了航空公司定价做法所面临的法律和监管压力。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
@@ -286,7 +404,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "suppress_core_badge": true
       },
       {
@@ -296,7 +414,7 @@
         "title": "乐高所有者收购Merlin，全面掌控这家陷入困境的主题公园帝国",
         "url": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/",
         "summary": "Merlin的这笔交易为体验经济提出了一个更大的问题：拥有知识产权的公司是否也更适合拥有实体体验。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
@@ -325,44 +443,162 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
         "source": "PhocusWire",
         "category": "industry_news",
-        "title": "在Phocuswright之后，美联航的AI客服机器人禁令看起来像是一个权宜之计",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRklWdGJ6VGF4aUxTMl9ITUtab2xTaVN5LWlhSVQ4bW9lRXdLbUprM0N0RDNKTVNnWFNVUEMxQS1KNm5BQ2NRU0s1RU9rc2JjUFJNendZUVBVdDllZUJjbzNGRFF1ZWRVSnAyZ1otTDhMcmpNM2VMejQtdXpBeTJLamFmc3k0R1I1NFFkaDJTNWdUS29HNXVnSFoxa0JQN3RBZE9xNlFjSQ?oc=5",
+        "title": "HomeToGo 从对 GetAway Group 的投资中获益，并收购了剩余股份",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNy00b2ZwaVNJQUx1S3RwalhCbGJ2eWFsQXctQ1g3MkdzVl9ieHhUSzJ3Uy0wYkZkRG5jSE1vS1p4cUpNQ2tzSE4xaXdhWFAwUUQ5ZEJ5UUY1WWdhdDBEcTV3LUdibzduWEx5ajZhWFg2VFZFZ2pva0V1MXFwZXV4dU9QTnRBMlBnelRRSmJVazNhWXJzUW9leHh1Z3JEU0tfS2dWYVVMWmtueWlnQnBwV283cm1FUWFBdHFv?oc=5",
         "summary": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
-        "content_type": "ai_application",
+        "content_type": "ma_investment",
         "policy_version": "2026-09-04-v6",
         "matched_rule_ids": [
           "vertical.allowed_theme"
         ],
         "manual_label": null,
-        "substantive_company_change": false,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关0/重要22/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "重要并购/融资保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "capital",
+          "competition"
+        ],
+        "title_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake",
+        "summary_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "insufficient_evidence",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Yahoo Finance",
+        "category": "industry_news",
+        "title": "Agoda推出行程规划画布，帮助旅行者在一处规划整个行程",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPME52cFo0X1hpcGFBeXFTQ1VRQ2hwQXh1YUJIelZOT3Z2aHlmMkxiMXBVbVZETklRSW8tYVdEdEpwaDB2NktjOFRPbk5pNElRYkVFNE1VbVRjWjdrRDhBTUJaVDUyakw4VzJHdkFtdHNGMFhDWExySnRSVXNmbGtXUWdHeF9ObHFLRFljd1FoeGc2ZGZsMzFjYTIyNA?oc=5",
+        "summary": "",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-11",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "product",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要14/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "product",
+          "core_company"
+        ],
+        "title_original": "Agoda Launches Trip Planner Canvas to Help Travelers Plan Their Whole Trip in One Place",
+        "summary_original": "Agoda Launches Trip Planner Canvas to Help Travelers Plan Their Whole Trip in One Place&nbsp;&nbsp;Yahoo Finance",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "insufficient_evidence",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Lokmat Times",
+        "category": "industry_news",
+        "title": "Agoda推出行程规划画布，助力轻松规划行程",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORlBDR0I3dFdoN1h1bFNEekVDR3F2Vmo3STRGMjNoX01NYnNwSVQxemFieUZsbWdtTjVsb1BVRkYtS0JaNVZyQkdqQndyTmM5OUt2cTFTbldoUUtXVUhoY1huZnVtc2ZYWGZyeF9RTE8xdnpvV0N0bDdTczNrVHNpejhIaERNamVXeVNJLXNBTTVfeTg2S1U5YXB6czgyR0k2Y2ViVU0zdGRlN2RUbTdFbFNMZ0hqbWo0MjVYMUpDZUjSAcABQVVfeXFMTkZQQ0dCN3RXaDdYdWxTRHpFQ0dxdlZqN0k0RjIzaF9NTWJzcElUMXphYnlGbG1nbU41bG9QVUZGLUtCWjVWckJHakJ3ck5jOTlLdnExU25XaFFLV1VIaGNYbmZ1bXNmWFhmcnhfUUxPMXZ6b1dDdGw3U3Mza1RzaXo4SGhETWplV3lTSS1zQU01X3k4NktVOWFwenM4MkdJNmNlYlVNM3RkZTdkVG03RWxTTGdIam1qNDI1WDFKQ2VI?oc=5",
+        "summary": "Agoda推出行程规划画布，助力轻松规划行程  《洛克马特时报》",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-11",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "product",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关5/重要14/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "product",
+          "core_company"
+        ],
+        "title_original": "Agoda Introduces Trip Planner Canvas for Seamless Itinerary Organisation",
+        "summary_original": "Agoda Introduces Trip Planner Canvas for Seamless Itinerary Organisation&nbsp;&nbsp;Lokmat Times",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40",
+        "event_id": "ev_b741fb69d5",
+        "folded_into": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YcmVvaUZEdGdPbU0zczZ1cDNvdmNIdTgyRjh4RzdIeUZuQ3JMX1cyWERJVUVLRDE5VnYwQkRHSXNOTWZJME94d0docjZVVWh3WDRWVHhyZV9uQQ?oc=5"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Bloomberg Mobility (GN)",
+        "category": "industry_news",
+        "title": "分析师警告：优步“不值得投资”，Lyft“值得做空”",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5",
+        "summary": "分析师警告称，优步“不值得投资”，Lyft“值得做空”  Bloomberg.com",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-11",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ma_investment",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
         "selection_score": 60,
         "selection_status": "kept",
         "selection_reasons": [
           "评分(相关0/重要4/基本面0/证据10/来源4)",
-          "垂直媒体允许主题保底60"
+          "IR/ Bloomberg垂直源保底60"
         ],
         "rejection_reason": null,
         "impact_dimensions": [
-          "technology"
+          "capital",
+          "competition"
         ],
-        "title_original": "After Phocuswright, United's AI agent ban looks like a stopgap",
-        "summary_original": "After Phocuswright, United's AI agent ban looks like a stopgap&nbsp;&nbsp;PhocusWire",
+        "title_original": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares",
+        "summary_original": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares&nbsp;&nbsp;Bloomberg.com",
         "display_ready": true,
         "translation_status": "ready",
-        "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -430,9 +666,8 @@
         "selection_score": 60,
         "selection_status": "kept",
         "selection_reasons": [
-          "评分(相关5/重要14/基本面0/证据10/来源2)",
+          "评分(相关8/重要14/基本面0/证据10/来源2)",
           "重点公司(BKNG)",
-          "摘要重复标题(-20)",
           "实质动态/官方清单保底60"
         ],
         "rejection_reason": null,
@@ -448,42 +683,6 @@
         "summary_generated_at": "2026-12-13 18:15:52",
         "event_id": "ev_b741fb69d5",
         "folded_into": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YcmVvaUZEdGdPbU0zczZ1cDNvdmNIdTgyRjh4RzdIeUZuQ3JMX1cyWERJVUVLRDE5VnYwQkRHSXNOTWZJME94d0docjZVVWh3WDRWVHhyZV9uQQ?oc=5"
-      },
-      {
-        "date": "2026-12-11",
-        "source": "Bloomberg Mobility (GN)",
-        "category": "industry_news",
-        "title": "分析师警告：优步“不值得投资”，Lyft“值得做空”",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5",
-        "summary": "分析师警告称，优步“不值得投资”，Lyft“值得做空”  Bloomberg.com",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-11",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "ma_investment",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关0/重要4/基本面0/证据10/来源4)",
-          "IR/ Bloomberg垂直源保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "capital",
-          "competition"
-        ],
-        "title_original": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares",
-        "summary_original": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares&nbsp;&nbsp;Bloomberg.com",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
       },
       {
         "date": "2026-12-11",
@@ -517,44 +716,6 @@
         ],
         "title_original": "The Phocuswright Conference 2026 Launch Innovator: AltexSoft",
         "summary_original": "The Phocuswright Conference 2026 Launch Innovator: AltexSoft&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-12 20:29:53"
-      },
-      {
-        "date": "2026-12-11",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "HomeToGo 从对 GetAway Group 的投资中受益，并收购了剩余股份",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNy00b2ZwaVNJQUx1S3RwalhCbGJ2eWFsQXctQ1g3MkdzVl9ieHhUSzJ3Uy0wYkZkRG5jSE1vS1p4cUpNQ2tzSE4xaXdhWFAwUUQ5ZEJ5UUY1WWdhdDBEcTV3LUdibzduWEx5ajZhWFg2VFZFZ2pva0V1MXFwZXV4dU9QTnRBMlBnelRRSmJVazNhWXJzUW9leHh1Z3JEU0tfS2dWYVVMWmtueWlnQnBwV283cm1FUWFBdHFv?oc=5",
-        "summary": "",
-        "fetched_at": "2026-12-12 20:28:42",
-        "published_at": "2026-12-11",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "ma_investment",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关0/重要22/基本面0/证据4/来源4)",
-          "重要并购/融资保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "capital",
-          "competition"
-        ],
-        "title_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake",
-        "summary_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
@@ -674,47 +835,39 @@
         "summary_generated_at": "2026-12-11 20:20:19"
       },
       {
-        "date": "2026-12-11",
-        "source": "www.aap.com.au",
+        "date": "2026-12-10",
+        "source": "PhocusWire",
         "category": "industry_news",
-        "title": "Agoda推出行程规划画布，帮助旅行者在一处规划整个行程",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52SmFWRHpQRUxhQXgzY0tRQ0s1cXNVbHNwYUpTRnFJRnphTXN2MExIQXkzUVVNcHYxZXM0OGI2YjZrUVpfeEVkamxCZzdLM1BFeEFSY24ydHVoVUxZWHdTZzVIMkxiZ1o0?oc=5",
-        "summary": "Agoda推出行程规划画布，帮助旅行者在一处规划整个行程  www.aap.com.au",
-        "company": "BKNG",
-        "fetched_at": "2026-12-11 20:18:40",
-        "published_at": "2026-12-11",
+        "title": "回顾：25年前的在线旅游业",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcy04ZG1vVHRPbDgtVGpmdzI5ZmF2T1BmeEhmZ1dCVFFac09BS3hlaDVneTI3T1lpT1RKV2QzaGFLbnhEOHlFOEFMWFItclJSLXlFWnI5emdvRVhqYTBXY0tDeWJMSjM4VkVaWEFCUzdzR3B4WGVTM05hN2k5WlVvWU1B?oc=5",
+        "summary": "回顾：25年前的在线旅游业  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-10",
         "date_status": "known",
-        "entity_id": "BKNG",
-        "is_core_company": true,
+        "entity_id": null,
+        "is_core_company": false,
         "source_channel": "",
-        "content_type": "product",
+        "content_type": "general",
         "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
         "manual_label": null,
-        "substantive_company_change": true,
+        "substantive_company_change": false,
         "selection_score": 60,
         "selection_status": "kept",
         "selection_reasons": [
-          "评分(相关8/重要14/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "实质动态/官方清单保底60"
+          "评分(相关13/重要4/基本面0/证据10/来源4)",
+          "垂直媒体允许主题保底60"
         ],
         "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "core_company"
-        ],
-        "title_original": "Agoda Launches Trip Planner Canvas to Help Travelers Plan Their Whole Trip in One Place",
-        "summary_original": "Agoda Launches Trip Planner Canvas to Help Travelers Plan Their Whole Trip in One Place&nbsp;&nbsp;www.aap.com.au",
+        "impact_dimensions": [],
+        "title_original": "Flashback: The online travel industry 25 years ago",
+        "summary_original": "Flashback: The online travel industry 25 years ago&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-11 20:20:19",
-        "event_id": "ev_58f13728d9",
-        "related_sources": [
-          "Lokmat Times",
-          "FutureCIO"
-        ]
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -723,7 +876,7 @@
         "title": "Trip.com：80% 的滑雪季酒店预订不在滑雪小镇",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGJoRHd6a0ZQX19VRmRsaDhlMFNoQklsZm8tZ0szcmVMaUhlVDQ2ZnZkVTFXakZoNnIwd3huVF9SbDg3bW56enpCX2htZG5nUlUtWTRzcVlfQk5kcTFQcXlqQm94V0s3b1lyM3FDbWJZSGpqalBfWVBvdUw1WFpsZ0RYWDhlZkxmNnhQd1VJeWZJZw?oc=5",
         "summary": "Trip.com：80% 的滑雪季酒店预订不选择滑雪小镇  旅行社中心",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -753,83 +906,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-10",
-        "source": "FutureCIO",
-        "category": "industry_news",
-        "title": "Agoda推出行程规划画布，帮助您规划行程",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDN2Wi15eDY5SHFyQy1Jdmh1Nlk0TFpPb0JtZl9HWGN3TEY4V3FUdkh0WXdlMjNoRnRVTlk2Rk5oQ041SXJ6Y2lSZVA1elpIZTBOcHFfM0tuUHNXUVVOaWZ5Mm84NTZJbUVIQm10UU9CSGZVbEFzV2xoekN5emNFUnJhRGFHN25lM0JwWGtwNA?oc=5",
-        "summary": "Agoda推出Trip Planner Canvas，用于组织行程规划  FutureCIO",
-        "company": "BKNG",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-10",
-        "date_status": "known",
-        "entity_id": "BKNG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关8/重要14/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "摘要重复标题(-20)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "core_company"
-        ],
-        "title_original": "Agoda launches Trip Planner Canvas to organise travel planning",
-        "summary_original": "Agoda launches Trip Planner Canvas to organise travel planning&nbsp;&nbsp;FutureCIO",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
-        "event_id": "ev_b741fb69d5",
-        "folded_into": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YcmVvaUZEdGdPbU0zczZ1cDNvdmNIdTgyRjh4RzdIeUZuQ3JMX1cyWERJVUVLRDE5VnYwQkRHSXNOTWZJME94d0docjZVVWh3WDRWVHhyZV9uQQ?oc=5"
-      },
-      {
-        "date": "2026-12-10",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "回顾：25年前的在线旅游业",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcy04ZG1vVHRPbDgtVGpmdzI5ZmF2T1BmeEhmZ1dCVFFac09BS3hlaDVneTI3T1lpT1RKV2QzaGFLbnhEOHlFOEFMWFItclJSLXlFWnI5emdvRVhqYTBXY0tDeWJMSjM4VkVaWEFCUzdzR3B4WGVTM05hN2k5WlVvWU1B?oc=5",
-        "summary": "回顾：25年前的在线旅游业  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-10",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关13/重要4/基本面0/证据10/来源4)",
-          "垂直媒体允许主题保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [],
-        "title_original": "Flashback: The online travel industry 25 years ago",
-        "summary_original": "Flashback: The online travel industry 25 years ago&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -838,11 +915,11 @@
         "title": "航空公司如何将互联性融入乘客体验",
         "url": "https://skift.com/2026/12/10/airline-connectivity-passenger-experience/",
         "summary": "航空公司的网络连接决定了应用程序、改签提醒和优惠信息是否能在乘客落地时送达。 了解 eSIM 合作伙伴关系如何弥合差距。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -878,11 +955,11 @@
         "title": "谷歌希望人工智能不仅能规划行程，还能预订行程",
         "url": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
         "summary": "多达 80% 的中东旅客使用人工智能来规划行程。 在这些平台上成交的订单不到 1%。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -908,13 +985,53 @@
         "translation_status": "ready"
       },
       {
+        "date": "2026-12-10",
+        "source": "FutureCIO",
+        "category": "industry_news",
+        "title": "Agoda推出行程规划画布，帮助您规划行程",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDN2Wi15eDY5SHFyQy1Jdmh1Nlk0TFpPb0JtZl9HWGN3TEY4V3FUdkh0WXdlMjNoRnRVTlk2Rk5oQ041SXJ6Y2lSZVA1elpIZTBOcHFfM0tuUHNXUVVOaWZ5Mm84NTZJbUVIQm10UU9CSGZVbEFzV2xoekN5emNFUnJhRGFHN25lM0JwWGtwNA?oc=5",
+        "summary": "Agoda推出Trip Planner Canvas，用于组织行程规划  FutureCIO",
+        "company": "BKNG",
+        "fetched_at": "2026-12-13 18:14:51",
+        "published_at": "2026-12-10",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "product",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要14/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "product",
+          "core_company"
+        ],
+        "title_original": "Agoda launches Trip Planner Canvas to organise travel planning",
+        "summary_original": "Agoda launches Trip Planner Canvas to organise travel planning&nbsp;&nbsp;FutureCIO",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-13 18:15:52",
+        "event_id": "ev_b741fb69d5",
+        "folded_into": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YcmVvaUZEdGdPbU0zczZ1cDNvdmNIdTgyRjh4RzdIeUZuQ3JMX1cyWERJVUVLRDE5VnYwQkRHSXNOTWZJME94d0docjZVVWh3WDRWVHhyZV9uQQ?oc=5"
+      },
+      {
         "date": "2026-12-09",
         "source": "PhocusWire",
         "category": "industry_news",
         "title": "途易集团首席执行官预计人工智能将对元搜索公司和在线旅行社造成冲击",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2xsemVhU3pBSEctR2hTVlpNN1VSMFAwVlh1Y09HMS1YT3phVk8ycWYxUjk1QVEzcm9qeXdfejUzUHZ5UmdTTWZsd2VONFdLMjZfUlB5YXlPVmpqS2xfV1pvS2hTa3FHNlhMOEhnQUZYYXVpU3dXNGdhcnVWODlxMnhuQXh5UlN3R05QdmlUdWtrck5QOGlUZzdNaG1kSjJj?oc=5",
         "summary": "TUI集团首席执行官预计人工智能将对元搜索公司和在线旅行社造成冲击  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -942,45 +1059,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-09",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGtaczRGeGVmLWZTZml1MWUxWVhXSHhmUWc2OERfSUtULVJjNU9qQmVPekxDMFNCM1VVclZLR3lYTS1yQnhmUm44Vm5jb1h5UjZHYm9mNVBFVjJGdkZ2dGRkdXpqMFRHc3lidmdBUDVaU19LWEIxdnFfdXVVOUxvZ0NGWVNVUXpRRHBtOG03UTVTNGFSOU9xM0FpUDR4Z2xDeHd6RVFhMmkxaldIZHZ1UHByWlV3Q2lWeDNlejdXUGg0aEliM0ZaTg?oc=5",
-        "summary": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-09",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "ai_application",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关3/重要4/基本面0/证据10/来源4)",
-          "摘要重复标题(-20)",
-          "垂直媒体允许主题保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "technology"
-        ],
-        "title_original": "AI agents can book travel, but brand preference starts before the conversation",
-        "summary_original": "AI agents can book travel, but brand preference starts before the conversation&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -989,7 +1068,7 @@
         "title": "热潮过后：旅行者继续使用人工智能，但在结账时停下脚步",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjJCRGpzM0RyNGRNaWMybFhseE5obmdIWDNDeW5Ib3Q0SHppYXpneUh1MGUyS0xYUW51MUJkZlBzNy15cEswN3Z3TWhYeFk5SktoMXVRTldSVWFaSGZQUVFlWFZ0bm5DeVRkMXFyNnFkT0dtcC1oNEEwcnpVUXJMUXc4N05ESnpZTWpYU1BGUFlwRllIRDlLcENZWTU?oc=5",
         "summary": "热潮过后：旅行者继续使用人工智能，但在结账时却停了下来  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -1017,7 +1096,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -1026,7 +1105,7 @@
         "title": "在人工智能时代建立、收购和出售旅游公司",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2JsU2FKWHY0bkI0eU9EdmlWRnhkNXUzT2JNRjk2OFlfb196Y0psVGt4R0tuNjlGZ2JwdXVlMDFmbFQyaEZHckI0Um96eXpVbmZTWjdWc1FIblNzWGxOcXdjWEQyMzkwMWZLR2hhNzJaVE9sOHNDYWxudUZZV0VBVi1xWXBfMzBZYy1ESGNGUjV4R0RSMHVmZA?oc=5",
         "summary": "在人工智能时代建立、收购和出售旅游公司  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -1054,7 +1133,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -1063,7 +1142,7 @@
         "title": "A&K和Crystal发布2028年邮轮航程",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMbkRnbHVxNmdxSFAweDQ3NE9EX1FLYnZCNVNBd0ZyaW5IS2FieV9Cd0NOQWJKYV9VMVMxNk5vaHA1Xy1xLTA5NHM4WHVOV3NlWENKYU1PbUc1a0pRSFRpbEZtcDU0ZWRhcjI5S3l3eGRrRVdt?oc=5",
         "summary": "A&K 和水晶邮轮揭晓 2028 年邮轮行程  《旅游周刊》",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -1091,7 +1170,47 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "ANTARA News",
+        "category": "industry_news",
+        "title": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty节日福利",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNS03Ri01YnpWRW11X1pVVTBjdHE4TWRCanF3T2wxdDljQ2ZfV1I4SzlZS3NpOVdsREVlOXJkSGFLckhoeWZyVnh1RUMycjR0TFdpRFczNmEwekRJcE5uWkNpMEpzUjh2dE12eHEzdTd6eEluYkhYendRbXdYOG1nSU1kTnNPZXIwemROLWl2WUJwc1RONENsVUk0WkhPYy1Za1dOUnFxNmRQVEF2Y2VGbVpiaW1zd2NYelM0R1JybERnelgtWmkwRFNpRdIB0AFBVV95cUxNUGNfbFVtdGMzZW8xMkJ2b3ZTZjN0b0UzSllMMDRpd3lQX0RPZjRBRzdlR21CVlVodEpSRW5TZnk4bWRzM2JYRjZFb2VLMXNEMHAzODUtRVJDLUMyQXdBMUR0ck1SUXk1M2JYcnJRU0hBWHBldjBNSC1LT3dWWjU3TmhfWkJqRWRpTTduSnZZM3ZIU1RfLVdPTkg4TlpMNTFUQ3JjRjJNdlgwejNMM3gwYVhjUERQVGFmVkpERjhyc0xhcVozWnhnY3c5QlVQaGFF?oc=5",
+        "summary": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty优惠，欢度节日季  ANTARA News",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "partnership",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要10/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "cooperation",
+          "core_company"
+        ],
+        "title_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season",
+        "summary_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season&nbsp;&nbsp;ANTARA News",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40",
+        "merged_same_article": 1
       },
       {
         "date": "2026-12-09",
@@ -1101,7 +1220,7 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3NlZXR0VVpZV2NPcVd3bXNjTHpjMnJCdDN5UW1pOE9VLV81WUZZSkNpNzJpV1pYbHl1ckZrd0dYWlBiUHlWWUpyVnQ3UWlrcjJPaklYX0lFTWNwTC1YUVRtZ3h6cno5NkFZN2dPTHZLcVcxYTQ1U25SSWREeEYzcWpkVTNBdmtOU245WC1oMkR5LVJ2MjIxTzBINEtoTmpRaXZSUzA3eWxUUWw5OVAwZjVqdVQ4dnVGYXJwYl9LSXZQT0ZXRjV1eW1R0gHPAUFVX3lxTE83eDZiNVhONWxhV2x6Zk1PeFIwMWJrakI1X2J3MC00NW1fWWpNVjVRcDJ2c25IM3pTQnZCSl9HZ2ZhcU94T3J1Ymotekx6MlNfTmw2S1VSbWNVMzJvMWQxcjdERDlMbXA3SERBcV92aHlEWnZ0dGdHRkZCblg1SDA4b2hfWDFIRUtkaWhjZFZaYUJqcEUxSkJiVVllMGc4OE5rRzBGTUpKZHpsSjQ4RmthMjN3a1dNMEoyZF9vdkJRaFpPUm1uMFFhLVlwUXFVOA?oc=5",
         "summary": "Airbnb 推出第二版《乡村承诺》，旨在支持「空心西班牙」的项目  Demócrata",
         "company": "ABNB",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": "ABNB",
@@ -1127,6 +1246,43 @@
         ],
         "title_original": "Airbnb launches the second edition of its Rural Commitment to support projects in Empty Spain",
         "summary_original": "Airbnb launches the second edition of its Rural Commitment to support projects in Empty Spain&nbsp;&nbsp;Demócrata",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGtaczRGeGVmLWZTZml1MWUxWVhXSHhmUWc2OERfSUtULVJjNU9qQmVPekxDMFNCM1VVclZLR3lYTS1yQnhmUm44Vm5jb1h5UjZHYm9mNVBFVjJGdkZ2dGRkdXpqMFRHc3lidmdBUDVaU19LWEIxdnFfdXVVOUxvZ0NGWVNVUXpRRHBtOG03UTVTNGFSOU9xM0FpUDR4Z2xDeHd6RVFhMmkxaldIZHZ1UHByWlV3Q2lWeDNlejdXUGg0aEliM0ZaTg?oc=5",
+        "summary": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在  PhocusWire",
+        "fetched_at": "2026-12-13 18:14:51",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要4/基本面18/证据10/来源4)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "AI agents can book travel, but brand preference starts before the conversation",
+        "summary_original": "AI agents can book travel, but brand preference starts before the conversation&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
@@ -1431,127 +1587,6 @@
         "title_original": "Etihad’s Next Chapter: Growth in a Fractured World",
         "display_ready": true,
         "translation_status": "ready"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "TTG Asia",
-        "category": "industry_news",
-        "title": "Agoda在移动应用程序中推出行程规划工具",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDBVSXlYYnhVUFQwUHk1cDhqVFpSYnp2UTM4MWxGNWRPR042SG50TUNxNkd0R3dPYnhEZGhtTHlNdVhvWmFoQ05lVDV0OXQ2SExYVzB3cnVuRXV5c2dLTHByUzBLUzBtY2FkQXVVb0lyYzY0b2haOThHbzhKY1JVay1meWtXYXpOQ1NxY1Bn?oc=5",
-        "summary": "Agoda在移动应用中推出行程规划工具  TTG Asia",
-        "company": "BKNG",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-08",
-        "date_status": "known",
-        "event_id": "ev_19fe342ee2",
-        "related_sources": [
-          "Wisevoter"
-        ],
-        "entity_id": "BKNG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关5/重要14/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "core_company"
-        ],
-        "title_original": "Agoda introduces trip planning tool in mobile app",
-        "summary_original": "Agoda introduces trip planning tool in mobile app&nbsp;&nbsp;TTG Asia",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "Wisevoter",
-        "category": "industry_news",
-        "title": "Agoda在移动应用程序中推出行程规划画布",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tWFJyYVhnNkQyTkpXODQ2Xy1HalpNd3ZOcFVzc1pwbTRhZVlIQ25SVTBuR0ZveGRlTHNHZTdFdXJtSXdUcDZ4SUoxbmlVbXNLVnVIbWpCUHJWRWowampmRUhsNTVXVXpnYnFOYy1LTmNZUlpqcVpTN1pGQQ?oc=5",
-        "summary": "Agoda在移动应用中推出行程规划画布  Wisevoter",
-        "company": "BKNG",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-08",
-        "date_status": "known",
-        "event_id": "ev_19fe342ee2",
-        "folded_into": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDBVSXlYYnhVUFQwUHk1cDhqVFpSYnp2UTM4MWxGNWRPR042SG50TUNxNkd0R3dPYnhEZGhtTHlNdVhvWmFoQ05lVDV0OXQ2SExYVzB3cnVuRXV5c2dLTHByUzBLUzBtY2FkQXVVb0lyYzY0b2haOThHbzhKY1JVay1meWtXYXpOQ1NxY1Bn?oc=5",
-        "entity_id": "BKNG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关5/重要14/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "core_company"
-        ],
-        "title_original": "Agoda Launches Trip Planner Canvas in Mobile App",
-        "summary_original": "Agoda Launches Trip Planner Canvas in Mobile App&nbsp;&nbsp;Wisevoter",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "Investing.com",
-        "category": "industry_news",
-        "title": "古根海姆看好Airbnb和Booking，对Expedia持谨慎态度。来自Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW5HNVI0RUVENk5xUG9TejNKNWNFR01rNUozRXYtWlJ3QVF6eDl6d29rcU1WN2U5c2VnNUZmMTFCT1JoT3kxY2NDQjdQeXdyZFJNYWxQTTg2QWtJVFRiZjRyZWJvQmtfZDlWb1N2TFhzWDdMck42RVNzZThhS3JVVlJwMTRGcmVFdEhzSy0zVzZ3VEhiQkpRU0ZiZW85blJhWVo1YXd5bDBhZEduaWJnZlh0NjFCNjA?oc=5",
-        "summary": "古根海姆看好Airbnb和Booking，对Expedia持谨慎态度。作者：Investing.com  Investing.com南非",
-        "company": "EXPE",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-08",
-        "date_status": "known",
-        "entity_id": "EXPE",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "ma_investment",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关10/重要4/基本面0/证据10/来源2)",
-          "重点公司(EXPE)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "capital",
-          "competition",
-          "core_company"
-        ],
-        "title_original": "Guggenheim bullish on Airbnb and Booking, cautious on Expedia By Investing.com",
-        "summary_original": "Guggenheim bullish on Airbnb and Booking, cautious on Expedia By Investing.com&nbsp;&nbsp;Investing.com South Africa",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
       }
     ]
   },
@@ -1565,7 +1600,7 @@
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzUkNLZzl6amdOX0NYZzJxWlFsV0xiZ3d0X1ZucEk3UlFQUy15M0xOUkg0SlFRaDItWHhsaVlJd1RSOTNBM0Q2NA?oc=5",
         "summary": "事关机票退改签，中国国航等10家航司、5家平台被敦促整改&nbsp;&nbsp;财联社",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-12",
         "date_status": "known",
         "entity_id": null,
@@ -1594,7 +1629,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -1604,7 +1639,7 @@
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02d3RoM1d0OE5VdC03UHRpVjFtdG9NbXNhTUYzd1hOaW1GclRqZkVyRGRqT1RGMmg0TEVvS3h1MEpqbGZ3elB3R0xtQ0JoWnFCVFZpS2xWbGRSMElha1hsNlVmUXJXaWxqYnc?oc=5",
         "summary": "杰富瑞：旅游与住宿板块OTA平台携程为首选标的，目标价为58美元／451港元&nbsp;&nbsp;TradingView",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -1631,7 +1666,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
       },
       {
@@ -1642,7 +1677,7 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xLXRyMzRoaGJTQVV6dVdmMFlrVWJhcDBVdjdTWUlENG92TUIyVlR5eVNVMTA0UlQ0WF9fOWlyVzk3U2UwLVFJMGR3Qjd6TGM?oc=5",
         "summary": "北京首都机场2026年旅客吞吐量突破7000万人次&nbsp;&nbsp;品橙旅游",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": null,
@@ -1670,7 +1705,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -1680,7 +1715,7 @@
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Cdmt1MV9pcS1idExjWm9EQVhOR1JVRlZHT1VreGdZcUNMbW9vUUpZXzBLUHh5RWF0Z3RmR0s4cnJPRHI5bVFHajVBeUg?oc=5",
         "summary": "间夜量增长近200%！飞猪：2026年新入驻酒店商家经营提速- 执惠&nbsp;&nbsp;tripvivid.com",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "event_id": "ev_ce0340ab51",
@@ -1710,7 +1745,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "related_sources": [
           "环球旅讯"
         ]
@@ -1724,7 +1759,7 @@
         "summary": "AI旗舰店怎么帮酒店“懂客人”？",
         "source_channel": "ota",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "event_id": "ev_ce0340ab51",
@@ -1755,7 +1790,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "folded_into": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Cdmt1MV9pcS1idExjWm9EQVhOR1JVRlZHT1VreGdZcUNMbW9vUUpZXzBLUHh5RWF0Z3RmR0s4cnJPRHI5bVFHajVBeUg?oc=5"
       },
       {
@@ -1805,7 +1840,7 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZnRjMXcwQ1JDV1p4R01ONm5NOXhKTVRtTE9ramZKQnFOY0d0OWUzY0N3V1NXeEV0R081aDl2Rzl0VUpPYnZIMUl0elBxV3BEZE9JS2J4TUZXaGdCV2xYenhBZE9aNjV4bUMwVGFjMFNyaDQ?oc=5",
         "summary": "透视携程三季报：旅游需求大分化，文旅商家进入“调改”时代&nbsp;&nbsp;潮新闻客户端",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -1832,7 +1867,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
       },
       {
@@ -1844,7 +1879,7 @@
         "summary": "“北上玩雪”的游客涌向长春",
         "source_channel": "ota",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "entity_id": null,
@@ -1869,7 +1904,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-07",
@@ -2060,13 +2095,13 @@
       },
       {
         "date": "2026-12-02",
-        "source": "tripvivid.com",
+        "source": "执惠",
         "category": "china_industry",
-        "title": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长- 执惠",
+        "title": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hdzBTaGJEU1hhNFFyc3A0ZW5udHpUd19VUlk3ZnJCbWNHdEZhNGFHaXIzT0Z1NHh3bEVEVXFmT2xySjZ5ODhiampPWFc?oc=5",
-        "summary": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长- 执惠&nbsp;&nbsp;tripvivid.com",
+        "summary": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长&nbsp;&nbsp;执惠",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2092,116 +2127,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-02",
-        "source": "证券时报网",
-        "category": "china_industry",
-        "title": "携程三季报：入境游预订量持续攀升，AI加速赋能提升运营效率，银发旅游产品表现成新亮点",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RaUM3dW1IZVZoVmR4REFjR05jVTJrU2JmSnlZOW1SSWltVFVrSDAyTS1sNFBoZU1QSEtnTzctT0FxekM4R3I2X05Nb21FWkViU0NuNVNLS2FGc1YtWmc?oc=5",
-        "summary": "携程三季报：入境游预订量持续攀升，AI加速赋能提升运营效率，银发旅游产品表现成新亮点&nbsp;&nbsp;证券时报网",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-10 19:32:41",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TCOM",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "earnings",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 74,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关13/重要4/基本面14/证据14/来源4)",
-          "重点公司(TCOM)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "financials",
-          "core_company"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-10 19:34:01"
-      },
-      {
-        "date": "2026-12-02",
-        "source": "澎湃新闻",
-        "category": "china_industry",
-        "title": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeEpaaHFBNVFuUlUyMmlBV3pwODJPaFFYQW8taGh2eU83Q3E1a1FaVUZaOWlHdlpFRVpXM3RIZWUxdE56T0duYVhGdi1JZDd5UFp3c2NBTU9lazM3VWpqVw?oc=5",
-        "summary": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”&nbsp;&nbsp;ThePaper.cn",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-08 16:32:30",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TCOM",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 75,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关8/重要4/基本面14/证据20/来源4)",
-          "重点公司(TCOM)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "core_company"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-08 16:33:08",
-        "merged_same_article": 1
-      },
-      {
-        "date": "2026-12-02",
-        "source": "执惠",
-        "category": "china_industry",
-        "title": "同程旅行：秋假热度退去迎错峰窗口期，部分航线票价降幅达60%",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tNzQ2bWdTU2hwMncxYmVQb2JXaUs2Z1REZms1MEtzak8wamx6V2liVWplWVVaRGZVRU9faEdPUTZsUF93eWJJa3ZSZzg?oc=5",
-        "summary": "同程旅行：秋假热度退去迎错峰窗口期，部分航线票价降幅达60%&nbsp;&nbsp;执惠",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-07 12:33:42",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TONGCHENG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "topic.airline",
-          "topic.airline.allowed_impact"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 70,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "航空业务影响(票价/行李费/退改签/供给流量/渠道/航线)",
-          "评分(相关5/重要4/基本面14/证据20/来源2)",
-          "重点公司(TONGCHENG)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "core_company",
-          "supply"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-07 12:34:29"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -2212,7 +2138,7 @@
         "summary": "从中日航班量规模来看，东航仍位居各航司首位，保持着较大的日本航线运力规模。",
         "source_channel": "home",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": null,
@@ -2240,7 +2166,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -2251,7 +2177,7 @@
         "summary": "入境游预定同比增长高双位数",
         "source_channel": "home",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2275,7 +2201,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
       }
     ],
@@ -2333,7 +2259,7 @@
         "ir_release_kind": "capital_governance",
         "content_type": "general",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "event_id": "ev_14a7f78724",
@@ -2353,7 +2279,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -2366,12 +2292,12 @@
         "primary_document": "d148835d6k.htm",
         "report_date": "2026-12-02",
         "file_description": "FORM 6-K",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "summary": "Trip.com Group Limited于2026-12-02提交6-K，报告期截至2026-12-02，披露境外发行人的重要公告或经营与财务信息。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:03",
+        "summary_generated_at": "2026-12-14 18:59:51",
         "sec_summary_version": 3,
         "sec_summary_kind": "metadata_detail",
         "entity_id": "TCOM",
@@ -2408,12 +2334,12 @@
         "primary_document": "d150743d6k.htm",
         "report_date": "2026-12-02",
         "file_description": "FORM 6-K",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "summary": "Trip.com Group Limited于2026-12-02提交6-K，报告期截至2026-12-02，披露境外发行人的重要公告或经营与财务信息。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:03",
+        "summary_generated_at": "2026-12-14 18:59:51",
         "sec_summary_version": 3,
         "sec_summary_kind": "metadata_detail",
         "entity_id": "TCOM",
@@ -2446,7 +2372,7 @@
         "title": "2026年第三季度業績公告",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200004_c.pdf",
         "summary": "季度業績",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": null,
@@ -2469,7 +2395,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-01",
@@ -2553,6 +2479,44 @@
     ],
     "company_news": [
       {
+        "date": "2026-12-14",
+        "source": "TTG China",
+        "category": "company_news",
+        "title": "斐济旅游局联合同程、飞猪推春节营销 拓展中国客源",
+        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPaFA3ODZBWjhqVUZwbmFsWGtYc0N6Vmg4NmtkMFlrRnluZVR4Wm5mRnRSSlZnNlUwQ3VMdHNJWElCMnVyX1VRdGZRN3EzdTBpbWlEMVJtMVpkUmd5OU1YLWF1NjZ6QWxWcWMxZDV1d0gyTC1xcXdVZEswbDVjSGpmSThoMWx4M0wtdFV2b0VVMGFJdk9FNngxalhHT0Z2MkV5X0w5emM3U09pNUVmcnZ0T1BpXzgyVnVrbG03WjBrZER5bTZIRmRMdmV5RVVVT191cmNhYVZvSl9oLWdaZmpVcUxCUEF2cmZhUlVtRW9SX0dOY080WVVPUGpRWktmSEJWZDB3RnRsbHJZaXpKZlN4VjkzLXRpZWd2ZlRTODJhZDhfWmQyUE5iU0xZZjRhMlVicERucGhPOHJNUlNNRmozTWNYYzN5cWx3aWRVSzRkcGM3QQ?oc=5",
+        "summary": "斐济旅游局联合同程、飞猪推春节营销 拓展中国客源&nbsp;&nbsp;TTG China",
+        "company": "同程",
+        "region_classification": "domestic",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": "FLIGGY",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "expansion",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要4/基本面0/证据10/来源2)",
+          "重点公司(FLIGGY)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "supply",
+          "market",
+          "core_company"
+        ],
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
         "date": "2026-12-12",
         "source": "中国新闻网",
         "category": "company_news",
@@ -2561,7 +2525,7 @@
         "summary": "“成都礼物” 携手携程推出联名礼盒&nbsp;&nbsp;中国新闻网",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-12",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2587,7 +2551,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -2598,7 +2562,7 @@
         "summary": "杰富瑞：旅游与住宿板块OTA平台携程为首选标的，目标价为58美元／451港元&nbsp;&nbsp;TradingView",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2625,7 +2589,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -2636,7 +2600,7 @@
         "summary": "学方法、对打法、促落地|桂林旅股携手携程开展入境游营销培训&nbsp;&nbsp;新浪财经",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2661,7 +2625,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -2698,6 +2662,42 @@
         "translation_status": "ready",
         "summary_status": "generated",
         "summary_generated_at": "2026-12-11 20:20:19"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "Sohu",
+        "category": "company_news",
+        "title": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3Nab00wSFpPY2xLZzlkd0xJSzJLQlgwMktiQktNWFZtd2w3Y0piRmlvS0NVVGVlVnlGajZvc0poanFSbEZFN25VT3lzTXl2YlE?oc=5",
+        "summary": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游&nbsp;&nbsp;Sohu",
+        "company": "携程",
+        "region_classification": "domestic",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": "TCOM",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "earnings",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关5/重要4/基本面14/证据10/来源2)",
+          "重点公司(TCOM)"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "financials",
+          "core_company"
+        ],
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -2742,12 +2742,12 @@
         "source": "中国民航网",
         "category": "company_news",
         "transport_security": "http",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "summary": "达拉斯是美国南部重要的航空货运枢纽，也是近年来北美货运业务增长较快的节点，其所在的德克萨斯州是美国半导体、航空航天、汽车及生命科学制造重镇，北德州地区更被誉为“硅草原”，航空货运货源基础雄厚。此次东航开通达拉斯航点，既是深耕当地货运市场，更可有效辐射美国南部腹地、衔接美墨跨境产业走廊。该航点以增量市场为主，能和东航目前已运营全货机航线的芝加哥、洛杉矶、纽约等门户货运航点形成错位互补，进一步增强跨太平洋供应链保障能力。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -2783,7 +2783,7 @@
         "summary": "透视携程三季报：旅游需求大分化，文旅商家进入“调改”时代&nbsp;&nbsp;潮新闻客户端",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -2810,7 +2810,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-08",
@@ -2937,7 +2937,7 @@
         "ir_release_kind": "other",
         "content_type": "general",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "policy_version": "2026-09-04-v6",
@@ -2955,43 +2955,42 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-03",
-        "source": "Sohu",
+        "source": "证券之星",
         "category": "company_news",
-        "title": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3Nab00wSFpPY2xLZzlkd0xJSzJLQlgwMktiQktNWFZtd2w3Y0piRmlvS0NVVGVlVnlGajZvc0poanFSbEZFN25VT3lzTXl2YlE?oc=5",
-        "summary": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游&nbsp;&nbsp;Sohu",
+        "title": "携程三季度入境游预订量同比高双位数增长_公司新闻_财经",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSU9iWUVYWk1YRzZTT1RJdVdYM0RWMGllWlhWSXVZbWdNVUZWZzlrRllQZEtHYXZuc2Y5a2VXRUZfclRRcnZSUW9QcG53RnJkMUlCTU9MdnFycHdaZHhONA?oc=5",
+        "summary": "携程三季度入境游预订量同比高双位数增长_公司新闻_财经&nbsp;&nbsp;证券之星",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "entity_id": "TCOM",
         "is_core_company": true,
         "source_channel": "",
-        "content_type": "earnings",
+        "content_type": "general",
         "policy_version": "2026-09-04-v6",
         "matched_rule_ids": [],
         "manual_label": null,
         "substantive_company_change": false,
-        "selection_score": 60,
+        "selection_score": 65,
         "selection_status": "kept",
         "selection_reasons": [
-          "评分(相关5/重要4/基本面14/证据10/来源2)",
+          "评分(相关10/重要4/基本面14/证据10/来源2)",
           "重点公司(TCOM)"
         ],
         "rejection_reason": null,
         "impact_dimensions": [
-          "financials",
           "core_company"
         ],
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-03",
@@ -3039,7 +3038,7 @@
         "summary": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”&nbsp;&nbsp;ThePaper.cn",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -3063,7 +3062,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -3074,7 +3073,7 @@
         "summary": "",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -3103,7 +3102,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -3114,7 +3113,7 @@
         "summary": "",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -3141,7 +3140,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -3443,91 +3442,53 @@
         "summary_status": "generated",
         "summary_generated_at": "2026-12-05 12:44:06",
         "merged_same_article": 1
-      },
-      {
-        "date": "2026-12-02",
-        "source": "新浪财经",
-        "category": "company_news",
-        "title": "携程第三季度净营收193亿元同比增5%，入境游预订实现高双位数增长",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNWpZeDdWS1FkOGV4WGJTTnE0UkplZXJ4ejE1V19tbkdyYW0zS2Y0ZE0zWEtlTGNJandQVmlrVlMxNjlsWmF2ODRtN2NjNVBnbW42ZElyTjNLdGJDR3o5S2VnSUh6elNNWks2TDVxX2hBQ2ktYnhmOQ?oc=5",
-        "summary": "携程第三季度净营收193亿元同比增5%，入境游预订实现高双位数增长&nbsp;&nbsp;新浪财经",
-        "company": "携程",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-04 19:41:59",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "event_id": "ev_be0dba55f8",
-        "related_sources": [
-          "驱动之家"
-        ],
-        "entity_id": "TCOM",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "earnings",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 93,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关10/重要22/基本面14/证据20/来源2)",
-          "重点公司(TCOM)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "financials",
-          "core_company"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-04 19:42:49",
-        "folded_into": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHektfanhlQkMtYzNoRUxkeFBmOWhHLXNzY3lOeEdqUTdFWXhoTjNSbVo0RHdsZlZxT2NYN1JVZ3otek5HTEtEZHNjTlM2Ym9LaVJ6S2ZTeFo?oc=5"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "“蓉沪快线”跨航司旅客自愿签转服...",
-        "url": "http://www.caacnews.com.cn/tt/202611/t20261130_1398646.html",
-        "source": "中国民航网",
-        "category": "company_news",
-        "transport_security": "http",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-11-30",
-        "date_status": "known",
-        "summary": "此次试点是在民航局运输司和民航西南、华东地区管理局指导下，成都双流国际机场联合成都天府国际机场、上海虹桥国际机场、上海浦东国际机场，携手国航、川航、东航、南航、藏航、成都航空、吉祥航空七家航司推出。目前，蓉沪航线日均往返航班94架次、运送旅客1.7万人次，商务出行需求旺盛。但此前旅客改签限制条件较多，特别是跨航司、跨目的地机场改签，往往需退票重购，既增加费用支出，出行灵活性也大打折扣。",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "topic.airline",
-          "topic.airline.allowed_impact"
-        ],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 78,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "航空业务影响(票价/行李费/退改签/供给流量/渠道/航线)",
-          "评分(相关14/重要25/基本面14/证据20/来源5)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "demand",
-          "supply"
-        ],
-        "display_ready": true,
-        "translation_status": "ready"
       }
     ]
   },
   "modules": {
     "intl_core_company": [
+      {
+        "date": "2026-12-14",
+        "source": "Agoda",
+        "category": "industry_news",
+        "title": "foodpanda与Agoda合作，为pandapro订阅会员提供免费VIP钻石级旅行身份和专属酒店折扣",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRkswMk1MbUtwbkYwQ1NsZDBrU09MTHZsTmtsZi01eEs0d0gwY2stVVZ5MUdUNC0zUGFwdk5SMlY0b2t1a1ZFd2wtekYwRl9ubTlaMUJGMktSbERVam9mTncxdkxLUDIxQ2k3bEt3TXR3V25BT29JVE1rS0FRNFlGMzhFX251SXp0Y3dfTW04OEpocE5hV3lUQUctWmxTcGtJRU5iT05fTS03QUIzbGFObHIySHk3blo3NElyNXpQbGxqdFV0cE9Wb3RnREJoTUZiTDJ3TFZ6X0JXWW9LWlBxamwyVQ?oc=5",
+        "summary": "foodpanda合作伙伴Agoda为pandapro订阅会员提供免费VIP钻石级旅行身份和专属酒店折扣  Alvinology",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "partnership",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "topic.hotel",
+          "topic.hotel.ota_direct_exception"
+        ],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关14/重要10/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "cooperation",
+          "core_company"
+        ],
+        "title_original": "foodpanda Partners Agoda to Give pandapro Subscribers Free VIP Diamond Travel Status and Exclusive Hotel Discounts",
+        "summary_original": "foodpanda Partners Agoda to Give pandapro Subscribers Free VIP Diamond Travel Status and Exclusive Hotel Discounts&nbsp;&nbsp;Alvinology",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
       {
         "date": "2026-12-13",
         "source": "KarloBag.eu",
@@ -3536,7 +3497,7 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2FRYngyLUl1d2NESm14YV9kVEswU3pteDNjOF9xaUF6SzFCQ1pvaTRHSlM2NHFHX1NONnlJWHJUS0EtQkJ2bEZyanBoc1E2WTVQQmhzckx5RHR1UGpuX1pWUXVBaGJ2SHJBMEZ1WFRHYWtacmZoVHlGQk90MFozNGhfNmY0VDFfdnBTWTVvVEc4OThfTXYteHVjdENYRENZNkFvU2JFMmlsZHZyVmlidEdfRFBGZnp6?oc=5",
         "summary": "波兰出台新的Airbnb和租赁规则  KarloBag.eu",
         "company": "ABNB",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-13",
         "date_status": "known",
         "entity_id": "ABNB",
@@ -3564,7 +3525,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -3687,13 +3648,53 @@
       },
       {
         "date": "2026-12-09",
+        "source": "ANTARA News",
+        "category": "industry_news",
+        "title": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty节日福利",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNS03Ri01YnpWRW11X1pVVTBjdHE4TWRCanF3T2wxdDljQ2ZfV1I4SzlZS3NpOVdsREVlOXJkSGFLckhoeWZyVnh1RUMycjR0TFdpRFczNmEwekRJcE5uWkNpMEpzUjh2dE12eHEzdTd6eEluYkhYendRbXdYOG1nSU1kTnNPZXIwemROLWl2WUJwc1RONENsVUk0WkhPYy1Za1dOUnFxNmRQVEF2Y2VGbVpiaW1zd2NYelM0R1JybERnelgtWmkwRFNpRdIB0AFBVV95cUxNUGNfbFVtdGMzZW8xMkJ2b3ZTZjN0b0UzSllMMDRpd3lQX0RPZjRBRzdlR21CVlVodEpSRW5TZnk4bWRzM2JYRjZFb2VLMXNEMHAzODUtRVJDLUMyQXdBMUR0ck1SUXk1M2JYcnJRU0hBWHBldjBNSC1LT3dWWjU3TmhfWkJqRWRpTTduSnZZM3ZIU1RfLVdPTkg4TlpMNTFUQ3JjRjJNdlgwejNMM3gwYVhjUERQVGFmVkpERjhyc0xhcVozWnhnY3c5QlVQaGFF?oc=5",
+        "summary": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty优惠，欢度节日季  ANTARA News",
+        "company": "BKNG",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": "BKNG",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "partnership",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要10/基本面0/证据10/来源2)",
+          "重点公司(BKNG)",
+          "摘要重复标题(-20)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "cooperation",
+          "core_company"
+        ],
+        "title_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season",
+        "summary_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season&nbsp;&nbsp;ANTARA News",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40",
+        "merged_same_article": 1
+      },
+      {
+        "date": "2026-12-09",
         "source": "Demócrata",
         "category": "industry_news",
         "title": "Airbnb 推出第二版乡村承诺，支持“空心西班牙”的项目",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3NlZXR0VVpZV2NPcVd3bXNjTHpjMnJCdDN5UW1pOE9VLV81WUZZSkNpNzJpV1pYbHl1ckZrd0dYWlBiUHlWWUpyVnQ3UWlrcjJPaklYX0lFTWNwTC1YUVRtZ3h6cno5NkFZN2dPTHZLcVcxYTQ1U25SSWREeEYzcWpkVTNBdmtOU245WC1oMkR5LVJ2MjIxTzBINEtoTmpRaXZSUzA3eWxUUWw5OVAwZjVqdVQ4dnVGYXJwYl9LSXZQT0ZXRjV1eW1R0gHPAUFVX3lxTE83eDZiNVhONWxhV2x6Zk1PeFIwMWJrakI1X2J3MC00NW1fWWpNVjVRcDJ2c25IM3pTQnZCSl9HZ2ZhcU94T3J1Ymotekx6MlNfTmw2S1VSbWNVMzJvMWQxcjdERDlMbXA3SERBcV92aHlEWnZ0dGdHRkZCblg1SDA4b2hfWDFIRUtkaWhjZFZaYUJqcEUxSkJiVVllMGc4OE5rRzBGTUpKZHpsSjQ4RmthMjN3a1dNMEoyZF9vdkJRaFpPUm1uMFFhLVlwUXFVOA?oc=5",
         "summary": "Airbnb 推出第二版《乡村承诺》，旨在支持「空心西班牙」的项目  Demócrata",
         "company": "ABNB",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": "ABNB",
@@ -3722,46 +3723,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-09",
-        "source": "ANTARA News",
-        "category": "industry_news",
-        "title": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty节日福利",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUGNfbFVtdGMzZW8xMkJ2b3ZTZjN0b0UzSllMMDRpd3lQX0RPZjRBRzdlR21CVlVodEpSRW5TZnk4bWRzM2JYRjZFb2VLMXNEMHAzODUtRVJDLUMyQXdBMUR0ck1SUXk1M2JYcnJRU0hBWHBldjBNSC1LT3dWWjU3TmhfWkJqRWRpTTduSnZZM3ZIU1RfLVdPTkg4TlpMNTFUQ3JjRjJNdlgwejNMM3gwYVhjUERQVGFmVkpERjhyc0xhcVozWnhnY3c5QlVQaGFF0gHQAUFVX3lxTE1QY19sVW10YzNlbzEyQnZvdlNmM3RvRTNKWUwwNGl3eVBfRE9mNEFHN2VHbUJWVWh0SlJFblNmeThtZHMzYlhGNkVvZUsxc0QwcDM4NS1FUkMtQzJBd0ExRHRyTVJReTUzYlhyclFTSEFYcGV2ME1ILUtPd1ZaNTdOaF9aQmpFZGlNN25KdlkzdkhTVF8tV09OSDhOWkw1MVRDcmNGMk12WDB6M0wzeDBhWGNQRFBUYWZWSkRGOHJzTGFxWjNaeGdjdzlCVVBoYUU?oc=5",
-        "summary": "Agoda与OLIVE YOUNG合作，为游客带来更多K-Beauty优惠，欢度节日季  ANTARA News",
-        "company": "BKNG",
-        "fetched_at": "2026-12-12 20:28:42",
-        "published_at": "2026-12-09",
-        "date_status": "known",
-        "entity_id": "BKNG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "partnership",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关8/重要10/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "cooperation",
-          "core_company",
-          "demand"
-        ],
-        "title_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season",
-        "summary_original": "Agoda Partners with OLIVE YOUNG to Bring Travelers More K-Beauty Benefits This Holiday Season&nbsp;&nbsp;ANTARA News",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-12 20:29:53"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -3878,90 +3840,85 @@
         "summary_original": "在 11 月的 Airbnb 第三季度财报电话会议上，Brian Chesky 多次提到 Pepijn Rijvers。",
         "display_ready": true,
         "translation_status": "ready"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "TTG Asia",
-        "category": "industry_news",
-        "title": "Agoda在移动应用程序中推出行程规划工具",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDBVSXlYYnhVUFQwUHk1cDhqVFpSYnp2UTM4MWxGNWRPR042SG50TUNxNkd0R3dPYnhEZGhtTHlNdVhvWmFoQ05lVDV0OXQ2SExYVzB3cnVuRXV5c2dLTHByUzBLUzBtY2FkQXVVb0lyYzY0b2haOThHbzhKY1JVay1meWtXYXpOQ1NxY1Bn?oc=5",
-        "summary": "Agoda在移动应用中推出行程规划工具  TTG Asia",
-        "company": "BKNG",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-08",
-        "date_status": "known",
-        "event_id": "ev_19fe342ee2",
-        "related_sources": [
-          "Wisevoter"
-        ],
-        "entity_id": "BKNG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关5/重要14/基本面0/证据10/来源2)",
-          "重点公司(BKNG)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "core_company"
-        ],
-        "title_original": "Agoda introduces trip planning tool in mobile app",
-        "summary_original": "Agoda introduces trip planning tool in mobile app&nbsp;&nbsp;TTG Asia",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "Investing.com",
-        "category": "industry_news",
-        "title": "古根海姆看好Airbnb和Booking，对Expedia持谨慎态度。来自Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW5HNVI0RUVENk5xUG9TejNKNWNFR01rNUozRXYtWlJ3QVF6eDl6d29rcU1WN2U5c2VnNUZmMTFCT1JoT3kxY2NDQjdQeXdyZFJNYWxQTTg2QWtJVFRiZjRyZWJvQmtfZDlWb1N2TFhzWDdMck42RVNzZThhS3JVVlJwMTRGcmVFdEhzSy0zVzZ3VEhiQkpRU0ZiZW85blJhWVo1YXd5bDBhZEduaWJnZlh0NjFCNjA?oc=5",
-        "summary": "古根海姆看好Airbnb和Booking，对Expedia持谨慎态度。作者：Investing.com  Investing.com南非",
-        "company": "EXPE",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-08",
-        "date_status": "known",
-        "entity_id": "EXPE",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "ma_investment",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关10/重要4/基本面0/证据10/来源2)",
-          "重点公司(EXPE)",
-          "实质动态/官方清单保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "capital",
-          "competition",
-          "core_company"
-        ],
-        "title_original": "Guggenheim bullish on Airbnb and Booking, cautious on Expedia By Investing.com",
-        "summary_original": "Guggenheim bullish on Airbnb and Booking, cautious on Expedia By Investing.com&nbsp;&nbsp;Investing.com South Africa",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
       }
     ],
     "intl_industry": [
+      {
+        "date": "2026-12-14",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "人工智能代理可以找到旅行体验，但预订才是难点所在",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHZCVnJZTkYxRnRWRm9vVjFMRm1nLWFLMmZhRGh0cXlwa0YxVmdaV2dseEc4RFhvcGp1akYwT3p2Z3lFLVp5bUxqQ0lTN2VjOVdhNU9tYnNoeWtLVW5GOTVqTFZVLU9Ma3NXelB4RmFfVGlqRXh0alViQ0hmZUp2LUZGSlI1S2FTSGplN0hiTTY?oc=5",
+        "summary": "人工智能代理可以找到旅游体验，但预订才是难点  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关13/重要4/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "AI agents can find travel experiences, but booking them is the hard part",
+        "summary_original": "AI agents can find travel experiences, but booking them is the hard part&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-14",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "旅游业的代理型人工智能分化：正在重塑业务的公司正在拉开差距",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUg0d0ZWaVFQZ2RBbmxqNVBESVRzMjRuMlJSem5udGQ2N1pLdzg4YWlfRmtHWC1HVzl5aHdIc3ZrVzl1cl9RZUJmdmRobnJrSEZRWjN4V1hQZjJKaFdfelF6Nkt2Rkt4eTRyTEctZnVFLVVDTEhHdXA1U0ZJdkkzZHlJVlVxa05ZZ3VacGxfNGUtaEgwRV9qNFZDcnp0OEhmeEt2WDQ4cWI?oc=5",
+        "summary": "旅游业的代理人工智能分化：正在重建的公司正在拉开差距  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关3/重要4/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "Travel’s agentic AI divide: The companies rebuilding are pulling away",
+        "summary_original": "Travel’s agentic AI divide: The companies rebuilding are pulling away&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
       {
         "date": "2026-12-11",
         "source": "Skift",
@@ -3969,7 +3926,7 @@
         "title": "达美航空因被指控使用客户资料设定个人票价而被起诉",
         "url": "https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/",
         "summary": "该诉讼的指控未经证实，达美航空断然否认使用个人数据来设定个人票价。 尽管如此，该案仍加剧了航空公司定价做法所面临的法律和监管压力。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
@@ -3999,7 +3956,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "suppress_core_badge": true
       },
       {
@@ -4009,7 +3966,7 @@
         "title": "乐高所有者收购Merlin，全面掌控这家陷入困境的主题公园帝国",
         "url": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/",
         "summary": "Merlin的这笔交易为体验经济提出了一个更大的问题：拥有知识产权的公司是否也更适合拥有实体体验。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
@@ -4038,44 +3995,46 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
         "source": "PhocusWire",
         "category": "industry_news",
-        "title": "在Phocuswright之后，美联航的AI客服机器人禁令看起来像是一个权宜之计",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRklWdGJ6VGF4aUxTMl9ITUtab2xTaVN5LWlhSVQ4bW9lRXdLbUprM0N0RDNKTVNnWFNVUEMxQS1KNm5BQ2NRU0s1RU9rc2JjUFJNendZUVBVdDllZUJjbzNGRFF1ZWRVSnAyZ1otTDhMcmpNM2VMejQtdXpBeTJLamFmc3k0R1I1NFFkaDJTNWdUS29HNXVnSFoxa0JQN3RBZE9xNlFjSQ?oc=5",
+        "title": "HomeToGo 从对 GetAway Group 的投资中获益，并收购了剩余股份",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNy00b2ZwaVNJQUx1S3RwalhCbGJ2eWFsQXctQ1g3MkdzVl9ieHhUSzJ3Uy0wYkZkRG5jSE1vS1p4cUpNQ2tzSE4xaXdhWFAwUUQ5ZEJ5UUY1WWdhdDBEcTV3LUdibzduWEx5ajZhWFg2VFZFZ2pva0V1MXFwZXV4dU9QTnRBMlBnelRRSmJVazNhWXJzUW9leHh1Z3JEU0tfS2dWYVVMWmtueWlnQnBwV283cm1FUWFBdHFv?oc=5",
         "summary": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
-        "content_type": "ai_application",
+        "content_type": "ma_investment",
         "policy_version": "2026-09-04-v6",
         "matched_rule_ids": [
           "vertical.allowed_theme"
         ],
         "manual_label": null,
-        "substantive_company_change": false,
+        "substantive_company_change": true,
         "selection_score": 60,
         "selection_status": "kept",
         "selection_reasons": [
-          "评分(相关0/重要4/基本面0/证据10/来源4)",
-          "垂直媒体允许主题保底60"
+          "评分(相关0/重要22/基本面0/证据10/来源4)",
+          "摘要重复标题(-20)",
+          "重要并购/融资保底60"
         ],
         "rejection_reason": null,
         "impact_dimensions": [
-          "technology"
+          "capital",
+          "competition"
         ],
-        "title_original": "After Phocuswright, United's AI agent ban looks like a stopgap",
-        "summary_original": "After Phocuswright, United's AI agent ban looks like a stopgap&nbsp;&nbsp;PhocusWire",
+        "title_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake",
+        "summary_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -4084,7 +4043,7 @@
         "title": "分析师警告：优步“不值得投资”，Lyft“值得做空”",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5",
         "summary": "分析师警告称，优步“不值得投资”，Lyft“值得做空”  Bloomberg.com",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": null,
@@ -4111,7 +4070,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -4145,44 +4104,6 @@
         ],
         "title_original": "The Phocuswright Conference 2026 Launch Innovator: AltexSoft",
         "summary_original": "The Phocuswright Conference 2026 Launch Innovator: AltexSoft&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-12 20:29:53"
-      },
-      {
-        "date": "2026-12-11",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "HomeToGo 从对 GetAway Group 的投资中受益，并收购了剩余股份",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNy00b2ZwaVNJQUx1S3RwalhCbGJ2eWFsQXctQ1g3MkdzVl9ieHhUSzJ3Uy0wYkZkRG5jSE1vS1p4cUpNQ2tzSE4xaXdhWFAwUUQ5ZEJ5UUY1WWdhdDBEcTV3LUdibzduWEx5ajZhWFg2VFZFZ2pva0V1MXFwZXV4dU9QTnRBMlBnelRRSmJVazNhWXJzUW9leHh1Z3JEU0tfS2dWYVVMWmtueWlnQnBwV283cm1FUWFBdHFv?oc=5",
-        "summary": "",
-        "fetched_at": "2026-12-12 20:28:42",
-        "published_at": "2026-12-11",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "ma_investment",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关0/重要22/基本面0/证据4/来源4)",
-          "重要并购/融资保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "capital",
-          "competition"
-        ],
-        "title_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake",
-        "summary_original": "HomeToGo sees benefit from investment in GetAway Group, acquires remaining stake&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
@@ -4228,12 +4149,47 @@
       },
       {
         "date": "2026-12-10",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "回顾：25年前的在线旅游业",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcy04ZG1vVHRPbDgtVGpmdzI5ZmF2T1BmeEhmZ1dCVFFac09BS3hlaDVneTI3T1lpT1RKV2QzaGFLbnhEOHlFOEFMWFItclJSLXlFWnI5emdvRVhqYTBXY0tDeWJMSjM4VkVaWEFCUzdzR3B4WGVTM05hN2k5WlVvWU1B?oc=5",
+        "summary": "回顾：25年前的在线旅游业  PhocusWire",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-10",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "general",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关13/重要4/基本面0/证据10/来源4)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [],
+        "title_original": "Flashback: The online travel industry 25 years ago",
+        "summary_original": "Flashback: The online travel industry 25 years ago&nbsp;&nbsp;PhocusWire",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-10",
         "source": "Trip.com",
         "category": "industry_news",
         "title": "Trip.com：80% 的滑雪季酒店预订不在滑雪小镇",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGJoRHd6a0ZQX19VRmRsaDhlMFNoQklsZm8tZ0szcmVMaUhlVDQ2ZnZkVTFXakZoNnIwd3huVF9SbDg3bW56enpCX2htZG5nUlUtWTRzcVlfQk5kcTFQcXlqQm94V0s3b1lyM3FDbWJZSGpqalBfWVBvdUw1WFpsZ0RYWDhlZkxmNnhQd1VJeWZJZw?oc=5",
         "summary": "Trip.com：80% 的滑雪季酒店预订不选择滑雪小镇  旅行社中心",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -4263,42 +4219,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-10",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "回顾：25年前的在线旅游业",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcy04ZG1vVHRPbDgtVGpmdzI5ZmF2T1BmeEhmZ1dCVFFac09BS3hlaDVneTI3T1lpT1RKV2QzaGFLbnhEOHlFOEFMWFItclJSLXlFWnI5emdvRVhqYTBXY0tDeWJMSjM4VkVaWEFCUzdzR3B4WGVTM05hN2k5WlVvWU1B?oc=5",
-        "summary": "回顾：25年前的在线旅游业  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-10",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关13/重要4/基本面0/证据10/来源4)",
-          "垂直媒体允许主题保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [],
-        "title_original": "Flashback: The online travel industry 25 years ago",
-        "summary_original": "Flashback: The online travel industry 25 years ago&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -4307,11 +4228,11 @@
         "title": "航空公司如何将互联性融入乘客体验",
         "url": "https://skift.com/2026/12/10/airline-connectivity-passenger-experience/",
         "summary": "航空公司的网络连接决定了应用程序、改签提醒和优惠信息是否能在乘客落地时送达。 了解 eSIM 合作伙伴关系如何弥合差距。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -4347,11 +4268,11 @@
         "title": "谷歌希望人工智能不仅能规划行程，还能预订行程",
         "url": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
         "summary": "多达 80% 的中东旅客使用人工智能来规划行程。 在这些平台上成交的订单不到 1%。",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -4383,7 +4304,7 @@
         "title": "途易集团首席执行官预计人工智能将对元搜索公司和在线旅行社造成冲击",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2xsemVhU3pBSEctR2hTVlpNN1VSMFAwVlh1Y09HMS1YT3phVk8ycWYxUjk1QVEzcm9qeXdfejUzUHZ5UmdTTWZsd2VONFdLMjZfUlB5YXlPVmpqS2xfV1pvS2hTa3FHNlhMOEhnQUZYYXVpU3dXNGdhcnVWODlxMnhuQXh5UlN3R05QdmlUdWtrck5QOGlUZzdNaG1kSjJj?oc=5",
         "summary": "TUI集团首席执行官预计人工智能将对元搜索公司和在线旅行社造成冲击  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -4411,45 +4332,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-09",
-        "source": "PhocusWire",
-        "category": "industry_news",
-        "title": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGtaczRGeGVmLWZTZml1MWUxWVhXSHhmUWc2OERfSUtULVJjNU9qQmVPekxDMFNCM1VVclZLR3lYTS1yQnhmUm44Vm5jb1h5UjZHYm9mNVBFVjJGdkZ2dGRkdXpqMFRHc3lidmdBUDVaU19LWEIxdnFfdXVVOUxvZ0NGWVNVUXpRRHBtOG03UTVTNGFSOU9xM0FpUDR4Z2xDeHd6RVFhMmkxaldIZHZ1UHByWlV3Q2lWeDNlejdXUGg0aEliM0ZaTg?oc=5",
-        "summary": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-12-09",
-        "date_status": "known",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "ai_application",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "vertical.allowed_theme"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 60,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关3/重要4/基本面0/证据10/来源4)",
-          "摘要重复标题(-20)",
-          "垂直媒体允许主题保底60"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "technology"
-        ],
-        "title_original": "AI agents can book travel, but brand preference starts before the conversation",
-        "summary_original": "AI agents can book travel, but brand preference starts before the conversation&nbsp;&nbsp;PhocusWire",
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -4458,7 +4341,7 @@
         "title": "热潮过后：旅行者继续使用人工智能，但在结账时停下脚步",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjJCRGpzM0RyNGRNaWMybFhseE5obmdIWDNDeW5Ib3Q0SHppYXpneUh1MGUyS0xYUW51MUJkZlBzNy15cEswN3Z3TWhYeFk5SktoMXVRTldSVWFaSGZQUVFlWFZ0bm5DeVRkMXFyNnFkT0dtcC1oNEEwcnpVUXJMUXc4N05ESnpZTWpYU1BGUFlwRllIRDlLcENZWTU?oc=5",
         "summary": "热潮过后：旅行者继续使用人工智能，但在结账时却停了下来  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -4486,7 +4369,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -4495,7 +4378,7 @@
         "title": "在人工智能时代建立、收购和出售旅游公司",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2JsU2FKWHY0bkI0eU9EdmlWRnhkNXUzT2JNRjk2OFlfb196Y0psVGt4R0tuNjlGZ2JwdXVlMDFmbFQyaEZHckI0Um96eXpVbmZTWjdWc1FIblNzWGxOcXdjWEQyMzkwMWZLR2hhNzJaVE9sOHNDYWxudUZZV0VBVi1xWXBfMzBZYy1ESGNGUjV4R0RSMHVmZA?oc=5",
         "summary": "在人工智能时代建立、收购和出售旅游公司  PhocusWire",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -4523,7 +4406,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-09",
@@ -4532,7 +4415,7 @@
         "title": "A&K和Crystal发布2028年邮轮航程",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMbkRnbHVxNmdxSFAweDQ3NE9EX1FLYnZCNVNBd0ZyaW5IS2FieV9Cd0NOQWJKYV9VMVMxNk5vaHA1Xy1xLTA5NHM4WHVOV3NlWENKYU1PbUc1a0pRSFRpbEZtcDU0ZWRhcjI5S3l3eGRrRVdt?oc=5",
         "summary": "A&K 和水晶邮轮揭晓 2028 年邮轮行程  《旅游周刊》",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-09",
         "date_status": "known",
         "entity_id": null,
@@ -4557,6 +4440,43 @@
         ],
         "title_original": "A&K and Crystal unveil 2028 cruises",
         "summary_original": "A&K and Crystal unveil 2028 cruises&nbsp;&nbsp;Travel Weekly",
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "PhocusWire",
+        "category": "industry_news",
+        "title": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGtaczRGeGVmLWZTZml1MWUxWVhXSHhmUWc2OERfSUtULVJjNU9qQmVPekxDMFNCM1VVclZLR3lYTS1yQnhmUm44Vm5jb1h5UjZHYm9mNVBFVjJGdkZ2dGRkdXpqMFRHc3lidmdBUDVaU19LWEIxdnFfdXVVOUxvZ0NGWVNVUXpRRHBtOG03UTVTNGFSOU9xM0FpUDR4Z2xDeHd6RVFhMmkxaldIZHZ1UHByWlV3Q2lWeDNlejdXUGg0aEliM0ZaTg?oc=5",
+        "summary": "AI 代理可以预订行程，但品牌偏好在对话开始之前就已经存在  PhocusWire",
+        "fetched_at": "2026-12-13 18:14:51",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": null,
+        "is_core_company": false,
+        "source_channel": "",
+        "content_type": "ai_application",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [
+          "vertical.allowed_theme"
+        ],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要4/基本面18/证据10/来源4)",
+          "垂直媒体允许主题保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "technology"
+        ],
+        "title_original": "AI agents can book travel, but brand preference starts before the conversation",
+        "summary_original": "AI agents can book travel, but brand preference starts before the conversation&nbsp;&nbsp;PhocusWire",
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
@@ -4720,13 +4640,13 @@
         "primary_document": "xslF345X06/wk-form4_1796422389.xml",
         "report_date": "2026-12-04",
         "file_description": "FORM 4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-04",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000154904126000005/wk-form4_1796422389.xml",
         "summary": "Dzielak Robert J（首席法务官兼公司秘书）于2026-12-04申报EXPE股票变动：出售3,506股普通股（申报价255.00美元/股），交易后直接持有105,714股。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -4762,13 +4682,13 @@
         "primary_document": "xslF345X06/wk-form4_1796333966.xml",
         "report_date": "2026-12-02",
         "file_description": "FORM 4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000153026726000005/wk-form4_1796333966.xml",
         "summary": "Soliday Lance A（首席会计官）于2026-12-02申报EXPE股票变动：出售1,477股普通股（申报价255.08美元/股），交易后直接持有11,265股；赠与468股普通股。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -4804,13 +4724,13 @@
         "primary_document": "xslF345X06/ownership.xml",
         "report_date": "2026-12-01",
         "file_description": "4",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/ownership.xml",
         "summary": "Chesky Brian（首席执行官、董事、10%以上股东）于2026-12-01申报ABNB股票变动：转换取得173,079股A类普通股；出售242,310股A类普通股（申报价178.83–185.18美元/股），交易后直接持有10,259,375股。文件标注交易依据10b5-1计划执行。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "ABNB",
@@ -4846,13 +4766,13 @@
         "primary_document": "xsl144X01/primary_doc.xml",
         "report_date": "",
         "file_description": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1324424/000195004726011801/primary_doc.xml",
         "summary": "LANCE SOLIDAY（高管）拟于2026-12-02出售1,477股Common，申报总市值约37.7万美元，经纪商为Morgan Stanley Smith Barney LLC Executive Financial Services。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "EXPE",
@@ -4887,13 +4807,13 @@
         "primary_document": "xsl144X01/primary_doc.xml",
         "report_date": "",
         "file_description": "",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-01",
         "date_status": "known",
         "sec_detail_url": "https://www.sec.gov/Archives/edgar/data/1559720/000195917326008470/primary_doc.xml",
         "summary": "Chesky Brian（高管、董事）拟于2026-12-01出售242,310股A类股，申报总市值约4424.3万美元，经纪商为Fidelity Brokerage Services LLC。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:14:51",
+        "summary_generated_at": "2026-12-14 18:59:37",
         "sec_summary_version": 3,
         "sec_summary_kind": "document_detail",
         "entity_id": "ABNB",
@@ -4920,6 +4840,44 @@
     ],
     "dom_industry": [
       {
+        "date": "2026-12-14",
+        "source": "TTG China",
+        "category": "company_news",
+        "title": "斐济旅游局联合同程、飞猪推春节营销 拓展中国客源",
+        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPaFA3ODZBWjhqVUZwbmFsWGtYc0N6Vmg4NmtkMFlrRnluZVR4Wm5mRnRSSlZnNlUwQ3VMdHNJWElCMnVyX1VRdGZRN3EzdTBpbWlEMVJtMVpkUmd5OU1YLWF1NjZ6QWxWcWMxZDV1d0gyTC1xcXdVZEswbDVjSGpmSThoMWx4M0wtdFV2b0VVMGFJdk9FNngxalhHT0Z2MkV5X0w5emM3U09pNUVmcnZ0T1BpXzgyVnVrbG03WjBrZER5bTZIRmRMdmV5RVVVT191cmNhYVZvSl9oLWdaZmpVcUxCUEF2cmZhUlVtRW9SX0dOY080WVVPUGpRWktmSEJWZDB3RnRsbHJZaXpKZlN4VjkzLXRpZWd2ZlRTODJhZDhfWmQyUE5iU0xZZjRhMlVicERucGhPOHJNUlNNRmozTWNYYzN5cWx3aWRVSzRkcGM3QQ?oc=5",
+        "summary": "斐济旅游局联合同程、飞猪推春节营销 拓展中国客源&nbsp;&nbsp;TTG China",
+        "company": "同程",
+        "region_classification": "domestic",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-14",
+        "date_status": "known",
+        "entity_id": "FLIGGY",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "expansion",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": true,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要4/基本面0/证据10/来源2)",
+          "重点公司(FLIGGY)",
+          "实质动态/官方清单保底60"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "supply",
+          "market",
+          "core_company"
+        ],
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
         "date": "2026-12-12",
         "source": "财联社",
         "category": "china_industry",
@@ -4927,7 +4885,7 @@
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzUkNLZzl6amdOX0NYZzJxWlFsV0xiZ3d0X1ZucEk3UlFQUy15M0xOUkg0SlFRaDItWHhsaVlJd1RSOTNBM0Q2NA?oc=5",
         "summary": "事关机票退改签，中国国航等10家航司、5家平台被敦促整改&nbsp;&nbsp;财联社",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-12",
         "date_status": "known",
         "entity_id": null,
@@ -4956,7 +4914,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-12",
@@ -4967,7 +4925,7 @@
         "summary": "“成都礼物” 携手携程推出联名礼盒&nbsp;&nbsp;中国新闻网",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-12",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -4993,7 +4951,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-11",
@@ -5003,7 +4961,7 @@
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02d3RoM1d0OE5VdC03UHRpVjFtdG9NbXNhTUYzd1hOaW1GclRqZkVyRGRqT1RGMmg0TEVvS3h1MEpqbGZ3elB3R0xtQ0JoWnFCVFZpS2xWbGRSMElha1hsNlVmUXJXaWxqYnc?oc=5",
         "summary": "杰富瑞：旅游与住宿板块OTA平台携程为首选标的，目标价为58美元／451港元&nbsp;&nbsp;TradingView",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-11",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5030,7 +4988,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
       },
       {
@@ -5041,7 +4999,7 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xLXRyMzRoaGJTQVV6dVdmMFlrVWJhcDBVdjdTWUlENG92TUIyVlR5eVNVMTA0UlQ0WF9fOWlyVzk3U2UwLVFJMGR3Qjd6TGM?oc=5",
         "summary": "北京首都机场2026年旅客吞吐量突破7000万人次&nbsp;&nbsp;品橙旅游",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": null,
@@ -5069,7 +5027,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -5080,7 +5038,7 @@
         "summary": "学方法、对打法、促落地|桂林旅股携手携程开展入境游营销培训&nbsp;&nbsp;新浪财经",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-10",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5105,7 +5063,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-10",
@@ -5184,6 +5142,42 @@
       },
       {
         "date": "2026-12-09",
+        "source": "Sohu",
+        "category": "company_news",
+        "title": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3Nab00wSFpPY2xLZzlkd0xJSzJLQlgwMktiQktNWFZtd2w3Y0piRmlvS0NVVGVlVnlGajZvc0poanFSbEZFN25VT3lzTXl2YlE?oc=5",
+        "summary": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游&nbsp;&nbsp;Sohu",
+        "company": "携程",
+        "region_classification": "domestic",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-09",
+        "date_status": "known",
+        "entity_id": "TCOM",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "earnings",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 60,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关5/重要4/基本面14/证据10/来源2)",
+          "重点公司(TCOM)"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "financials",
+          "core_company"
+        ],
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
+      },
+      {
+        "date": "2026-12-09",
         "source": "证券之星",
         "category": "company_news",
         "title": "携程Q3财报背后：中国文旅产业的结构性矛盾与增长新机遇_公司新闻_财经",
@@ -5226,7 +5220,7 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZnRjMXcwQ1JDV1p4R01ONm5NOXhKTVRtTE9ramZKQnFOY0d0OWUzY0N3V1NXeEV0R081aDl2Rzl0VUpPYnZIMUl0elBxV3BEZE9JS2J4TUZXaGdCV2xYenhBZE9aNjV4bUMwVGFjMFNyaDQ?oc=5",
         "summary": "透视携程三季报：旅游需求大分化，文旅商家进入“调改”时代&nbsp;&nbsp;潮新闻客户端",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5253,7 +5247,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
       },
       {
@@ -5265,7 +5259,7 @@
         "summary": "“北上玩雪”的游客涌向长春",
         "source_channel": "ota",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "entity_id": null,
@@ -5290,7 +5284,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-08",
@@ -5299,12 +5293,12 @@
         "source": "中国民航网",
         "category": "company_news",
         "transport_security": "http",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-08",
         "date_status": "known",
         "summary": "达拉斯是美国南部重要的航空货运枢纽，也是近年来北美货运业务增长较快的节点，其所在的德克萨斯州是美国半导体、航空航天、汽车及生命科学制造重镇，北德州地区更被誉为“硅草原”，航空货运货源基础雄厚。此次东航开通达拉斯航点，既是深耕当地货运市场，更可有效辐射美国南部腹地、衔接美墨跨境产业走廊。该航点以增量市场为主，能和东航目前已运营全货机航线的芝加哥、洛杉矶、纽约等门户货运航点形成错位互补，进一步增强跨太平洋供应链保障能力。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
+        "summary_generated_at": "2026-12-14 18:59:52",
         "entity_id": null,
         "is_core_company": false,
         "source_channel": "",
@@ -5643,7 +5637,7 @@
         "ir_release_kind": "other",
         "content_type": "general",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "policy_version": "2026-09-04-v6",
@@ -5661,53 +5655,52 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-03",
-        "source": "Sohu",
+        "source": "证券之星",
         "category": "company_news",
-        "title": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3Nab00wSFpPY2xLZzlkd0xJSzJLQlgwMktiQktNWFZtd2w3Y0piRmlvS0NVVGVlVnlGajZvc0poanFSbEZFN25VT3lzTXl2YlE?oc=5",
-        "summary": "罚单落地后的首份季报：国内变现放缓，携程“重注”入境游&nbsp;&nbsp;Sohu",
+        "title": "携程三季度入境游预订量同比高双位数增长_公司新闻_财经",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSU9iWUVYWk1YRzZTT1RJdVdYM0RWMGllWlhWSXVZbWdNVUZWZzlrRllQZEtHYXZuc2Y5a2VXRUZfclRRcnZSUW9QcG53RnJkMUlCTU9MdnFycHdaZHhONA?oc=5",
+        "summary": "携程三季度入境游预订量同比高双位数增长_公司新闻_财经&nbsp;&nbsp;证券之星",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-03",
         "date_status": "known",
         "entity_id": "TCOM",
         "is_core_company": true,
         "source_channel": "",
-        "content_type": "earnings",
+        "content_type": "general",
         "policy_version": "2026-09-04-v6",
         "matched_rule_ids": [],
         "manual_label": null,
         "substantive_company_change": false,
-        "selection_score": 60,
+        "selection_score": 65,
         "selection_status": "kept",
         "selection_reasons": [
-          "评分(相关5/重要4/基本面14/证据10/来源2)",
+          "评分(相关10/重要4/基本面14/证据10/来源2)",
           "重点公司(TCOM)"
         ],
         "rejection_reason": null,
         "impact_dimensions": [
-          "financials",
           "core_company"
         ],
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
-        "source": "tripvivid.com",
+        "source": "执惠",
         "category": "china_industry",
-        "title": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长- 执惠",
+        "title": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hdzBTaGJEU1hhNFFyc3A0ZW5udHpUd19VUlk3ZnJCbWNHdEZhNGFHaXIzT0Z1NHh3bEVEVXFmT2xySjZ5ODhiampPWFc?oc=5",
-        "summary": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长- 执惠&nbsp;&nbsp;tripvivid.com",
+        "summary": "斐济旅游局荣膺携程集团“2026年度卓越合作伙伴”奖， 持续深耕亚洲市场增长&nbsp;&nbsp;执惠",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5733,116 +5726,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
-      },
-      {
-        "date": "2026-12-02",
-        "source": "证券时报网",
-        "category": "china_industry",
-        "title": "携程三季报：入境游预订量持续攀升，AI加速赋能提升运营效率，银发旅游产品表现成新亮点",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RaUM3dW1IZVZoVmR4REFjR05jVTJrU2JmSnlZOW1SSWltVFVrSDAyTS1sNFBoZU1QSEtnTzctT0FxekM4R3I2X05Nb21FWkViU0NuNVNLS2FGc1YtWmc?oc=5",
-        "summary": "携程三季报：入境游预订量持续攀升，AI加速赋能提升运营效率，银发旅游产品表现成新亮点&nbsp;&nbsp;证券时报网",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-10 19:32:41",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TCOM",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "earnings",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 74,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关13/重要4/基本面14/证据14/来源4)",
-          "重点公司(TCOM)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "financials",
-          "core_company"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-10 19:34:01"
-      },
-      {
-        "date": "2026-12-02",
-        "source": "澎湃新闻",
-        "category": "china_industry",
-        "title": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeEpaaHFBNVFuUlUyMmlBV3pwODJPaFFYQW8taGh2eU83Q3E1a1FaVUZaOWlHdlpFRVpXM3RIZWUxdE56T0duYVhGdi1JZDd5UFp3c2NBTU9lazM3VWpqVw?oc=5",
-        "summary": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”&nbsp;&nbsp;ThePaper.cn",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-08 16:32:30",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TCOM",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 75,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "评分(相关8/重要4/基本面14/证据20/来源4)",
-          "重点公司(TCOM)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "core_company"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-08 16:33:08",
-        "merged_same_article": 1
-      },
-      {
-        "date": "2026-12-02",
-        "source": "执惠",
-        "category": "china_industry",
-        "title": "同程旅行：秋假热度退去迎错峰窗口期，部分航线票价降幅达60%",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tNzQ2bWdTU2hwMncxYmVQb2JXaUs2Z1REZms1MEtzak8wamx6V2liVWplWVVaRGZVRU9faEdPUTZsUF93eWJJa3ZSZzg?oc=5",
-        "summary": "同程旅行：秋假热度退去迎错峰窗口期，部分航线票价降幅达60%&nbsp;&nbsp;执惠",
-        "region_classification": "domestic",
-        "fetched_at": "2026-12-07 12:33:42",
-        "published_at": "2026-12-02",
-        "date_status": "known",
-        "entity_id": "TONGCHENG",
-        "is_core_company": true,
-        "source_channel": "",
-        "content_type": "general",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "topic.airline",
-          "topic.airline.allowed_impact"
-        ],
-        "manual_label": null,
-        "substantive_company_change": false,
-        "selection_score": 70,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "航空业务影响(票价/行李费/退改签/供给流量/渠道/航线)",
-          "评分(相关5/重要4/基本面14/证据20/来源2)",
-          "重点公司(TONGCHENG)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "core_company",
-          "supply"
-        ],
-        "display_ready": true,
-        "translation_status": "ready",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-07 12:34:29"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -5853,7 +5737,7 @@
         "summary": "从中日航班量规模来看，东航仍位居各航司首位，保持着较大的日本航线运力规模。",
         "source_channel": "home",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": null,
@@ -5881,7 +5765,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -5892,7 +5776,7 @@
         "summary": "入境游预定同比增长高双位数",
         "source_channel": "home",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5916,8 +5800,43 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52",
+        "summary_generated_at": "2026-12-14 19:00:40",
         "merged_same_article": 1
+      },
+      {
+        "date": "2026-12-02",
+        "source": "澎湃新闻",
+        "category": "company_news",
+        "title": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeEpaaHFBNVFuUlUyMmlBV3pwODJPaFFYQW8taGh2eU83Q3E1a1FaVUZaOWlHdlpFRVpXM3RIZWUxdE56T0duYVhGdi1JZDd5UFp3c2NBTU9lazM3VWpqVw?oc=5",
+        "summary": "携程集团：第三季度营业收入同比增长5%，“入境旅游持续保持强劲势头”&nbsp;&nbsp;ThePaper.cn",
+        "company": "携程",
+        "region_classification": "domestic",
+        "fetched_at": "2026-12-14 18:59:36",
+        "published_at": "2026-12-02",
+        "date_status": "known",
+        "entity_id": "TCOM",
+        "is_core_company": true,
+        "source_channel": "",
+        "content_type": "general",
+        "policy_version": "2026-09-04-v6",
+        "matched_rule_ids": [],
+        "manual_label": null,
+        "substantive_company_change": false,
+        "selection_score": 75,
+        "selection_status": "kept",
+        "selection_reasons": [
+          "评分(相关8/重要4/基本面14/证据20/来源4)",
+          "重点公司(TCOM)"
+        ],
+        "rejection_reason": null,
+        "impact_dimensions": [
+          "core_company"
+        ],
+        "display_ready": true,
+        "translation_status": "ready",
+        "summary_status": "generated",
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -5928,7 +5847,7 @@
         "summary": "",
         "company": "携程",
         "region_classification": "domestic",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": "TCOM",
@@ -5955,7 +5874,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "insufficient_evidence",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-02",
@@ -6221,45 +6140,6 @@
         "summary_status": "generated",
         "summary_generated_at": "2026-12-05 12:44:06",
         "merged_same_article": 1
-      },
-      {
-        "date": "2026-11-30",
-        "title": "“蓉沪快线”跨航司旅客自愿签转服...",
-        "url": "http://www.caacnews.com.cn/tt/202611/t20261130_1398646.html",
-        "source": "中国民航网",
-        "category": "company_news",
-        "transport_security": "http",
-        "fetched_at": "2026-12-13 18:14:51",
-        "published_at": "2026-11-30",
-        "date_status": "known",
-        "summary": "此次试点是在民航局运输司和民航西南、华东地区管理局指导下，成都双流国际机场联合成都天府国际机场、上海虹桥国际机场、上海浦东国际机场，携手国航、川航、东航、南航、藏航、成都航空、吉祥航空七家航司推出。目前，蓉沪航线日均往返航班94架次、运送旅客1.7万人次，商务出行需求旺盛。但此前旅客改签限制条件较多，特别是跨航司、跨目的地机场改签，往往需退票重购，既增加费用支出，出行灵活性也大打折扣。",
-        "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:04",
-        "entity_id": null,
-        "is_core_company": false,
-        "source_channel": "",
-        "content_type": "product",
-        "policy_version": "2026-09-04-v6",
-        "matched_rule_ids": [
-          "topic.airline",
-          "topic.airline.allowed_impact"
-        ],
-        "manual_label": null,
-        "substantive_company_change": true,
-        "selection_score": 78,
-        "selection_status": "kept",
-        "selection_reasons": [
-          "航空业务影响(票价/行李费/退改签/供给流量/渠道/航线)",
-          "评分(相关14/重要25/基本面14/证据20/来源5)"
-        ],
-        "rejection_reason": null,
-        "impact_dimensions": [
-          "product",
-          "demand",
-          "supply"
-        ],
-        "display_ready": true,
-        "translation_status": "ready"
       }
     ],
     "dom_disclosures": [
@@ -6312,12 +6192,12 @@
         "primary_document": "d148835d6k.htm",
         "report_date": "2026-12-02",
         "file_description": "FORM 6-K",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "summary": "Trip.com Group Limited于2026-12-02提交6-K，报告期截至2026-12-02，披露境外发行人的重要公告或经营与财务信息。",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:03",
+        "summary_generated_at": "2026-12-14 18:59:51",
         "sec_summary_version": 3,
         "sec_summary_kind": "metadata_detail",
         "entity_id": "TCOM",
@@ -6351,7 +6231,7 @@
         "title": "2026年第三季度業績公告",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200004_c.pdf",
         "summary": "季度業績",
-        "fetched_at": "2026-12-13 18:14:51",
+        "fetched_at": "2026-12-14 18:59:36",
         "published_at": "2026-12-02",
         "date_status": "known",
         "entity_id": null,
@@ -6374,7 +6254,7 @@
         "display_ready": true,
         "translation_status": "ready",
         "summary_status": "generated",
-        "summary_generated_at": "2026-12-13 18:15:52"
+        "summary_generated_at": "2026-12-14 19:00:40"
       },
       {
         "date": "2026-12-01",
@@ -6457,162 +6337,163 @@
       }
     ]
   },
-  "last_updated": "2026-12-13 18:15:52",
+  "last_updated": "2026-12-14 19:00:40",
   "last_updated_timezone": "Asia/Shanghai",
   "selection_report": {
-    "run_at": "2026-12-13 10:15:31",
+    "run_at": "2026-12-14 11:00:13",
     "policy_version": "2026-09-04-v6",
-    "raw_count": 264,
-    "kept_count": 92,
+    "raw_count": 262,
+    "kept_count": 90,
     "rejected_count": 172,
     "by_reason": {
-      "评分低于60且无保底资格": 133,
       "航空非准入主题": 9,
-      "无新事实短评": 10,
-      "Hotel非OTA相关": 14,
+      "评分低于60且无保底资格": 131,
+      "Hotel非OTA相关": 15,
+      "无新事实短评": 9,
       "软广/优惠促销/榜单": 1,
       "新闻合集/无具体事件页": 1,
-      "观点评论/泛分析": 2,
-      "消费者攻略/实测": 2
+      "股价/估值评论": 2,
+      "观点评论/泛分析": 3,
+      "消费者攻略/实测": 1
     },
     "quality": {
       "empty_categories": [],
-      "total_items": 92,
+      "total_items": 90,
       "unknown_date_count": 0,
       "no_summary_count": 10
     }
   },
   "update_status": "partial",
   "fetch_status": {
-    "attempted_at": "2026-12-13 18:12:52",
+    "attempted_at": "2026-12-14 18:57:35",
     "last_success_at": "2026-09-09 18:10:18",
     "status": "partial",
     "sources": {
       "SEC EDGAR BKNG": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:53",
+        "last_success_at": "2026-12-14 18:57:36",
         "item_count": 84,
-        "attempted_at": "2026-12-13 18:12:53"
+        "attempted_at": "2026-12-14 18:57:36"
       },
       "SEC EDGAR EXPE": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:54",
+        "last_success_at": "2026-12-14 18:57:37",
         "item_count": 89,
-        "attempted_at": "2026-12-13 18:12:54"
+        "attempted_at": "2026-12-14 18:57:37"
       },
       "SEC EDGAR ABNB": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:55",
+        "last_success_at": "2026-12-14 18:57:38",
         "item_count": 95,
-        "attempted_at": "2026-12-13 18:12:55"
+        "attempted_at": "2026-12-14 18:57:38"
       },
       "Skift": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:58",
+        "last_success_at": "2026-12-14 18:57:41",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:12:58"
+        "attempted_at": "2026-12-14 18:57:41"
       },
       "Bloomberg Markets": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:59",
+        "last_success_at": "2026-12-14 18:57:42",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:12:59"
+        "attempted_at": "2026-12-14 18:57:42"
       },
       "Bloomberg Technology": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:00",
-        "item_count": 7,
-        "attempted_at": "2026-12-13 18:13:00"
+        "last_success_at": "2026-12-14 18:57:43",
+        "item_count": 12,
+        "attempted_at": "2026-12-14 18:57:43"
       },
       "PhocusWire": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:01",
+        "last_success_at": "2026-12-14 18:57:44",
         "item_count": 42,
-        "attempted_at": "2026-12-13 18:13:01"
+        "attempted_at": "2026-12-14 18:57:44"
       },
       "Travel Weekly": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:02",
+        "last_success_at": "2026-12-14 18:57:45",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:02"
+        "attempted_at": "2026-12-14 18:57:45"
       },
       "Skyscanner": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:02",
+        "last_success_at": "2026-12-14 18:57:46",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:02"
+        "attempted_at": "2026-12-14 18:57:46"
       },
       "Klook": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:03",
+        "last_success_at": "2026-12-14 18:57:46",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:03"
+        "attempted_at": "2026-12-14 18:57:46"
       },
       "MakeMyTrip": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:04",
+        "last_success_at": "2026-12-14 18:57:47",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:04"
+        "attempted_at": "2026-12-14 18:57:47"
       },
       "Traveloka": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:05",
+        "last_success_at": "2026-12-14 18:57:48",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:05"
+        "attempted_at": "2026-12-14 18:57:48"
       },
       "Agoda": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:06",
+        "last_success_at": "2026-12-14 18:57:49",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:06"
+        "attempted_at": "2026-12-14 18:57:49"
       },
       "Trip.com": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:07",
+        "last_success_at": "2026-12-14 18:57:50",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:07"
+        "attempted_at": "2026-12-14 18:57:50"
       },
       "Booking.com": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:08",
+        "last_success_at": "2026-12-14 18:57:51",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:08"
+        "attempted_at": "2026-12-14 18:57:51"
       },
       "Expedia": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:09",
+        "last_success_at": "2026-12-14 18:57:52",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:09"
+        "attempted_at": "2026-12-14 18:57:52"
       },
       "Airbnb": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:10",
+        "last_success_at": "2026-12-14 18:57:53",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:10"
+        "attempted_at": "2026-12-14 18:57:53"
       },
       "Tripadvisor": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:11",
+        "last_success_at": "2026-12-14 18:57:54",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:11"
+        "attempted_at": "2026-12-14 18:57:54"
       },
       "Bloomberg Travel (GN)": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:15",
+        "last_success_at": "2026-12-14 18:57:58",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:15"
+        "attempted_at": "2026-12-14 18:57:58"
       },
       "Bloomberg Mobility (GN)": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:15",
+        "last_success_at": "2026-12-14 18:57:58",
         "item_count": 12,
-        "attempted_at": "2026-12-13 18:13:15"
+        "attempted_at": "2026-12-14 18:57:58"
       },
       "环球旅讯": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:53",
+        "last_success_at": "2026-12-14 18:58:43",
         "item_count": 48,
-        "attempted_at": "2026-12-13 18:13:53",
+        "attempted_at": "2026-12-14 18:58:43",
         "filter": {
           "raw": 48,
           "kept": 48,
@@ -6622,9 +6503,9 @@
       },
       "文旅部": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:59",
+        "last_success_at": "2026-12-14 18:58:44",
         "item_count": 11,
-        "attempted_at": "2026-12-13 18:13:59",
+        "attempted_at": "2026-12-14 18:58:44",
         "filter": {
           "raw": 11,
           "kept": 6,
@@ -6637,25 +6518,24 @@
       },
       "交通运输部": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:10",
+        "last_success_at": "2026-12-14 18:58:51",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:10",
+        "attempted_at": "2026-12-14 18:58:51",
         "filter": {
           "raw": 10,
           "kept": 1,
           "rejected": 9,
           "reasons": {
-            "include未命中": 6,
-            "货运|快递|邮政|大宗散货|集装箱|渔船|危险源|危化|中欧班列|卸船机|海事执法|物流园": 1,
-            "道路施工|公路建设|旅游公路|项目建设|工程建设|通用航空|港口|码头": 2
+            "include未命中": 8,
+            "热力十足|流动的.{0,6}|圆满完成|顺利进行|成效显著|展现.{0,6}风采|谱写.{0,6}篇章|助力.{0,6}发展|服务.{0,6}升级|保障.{0,6}有力": 1
           }
         }
       },
       "中国民航网": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:28",
+        "last_success_at": "2026-12-14 18:59:10",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:28",
+        "attempted_at": "2026-12-14 18:59:10",
         "filter": {
           "raw": 10,
           "kept": 5,
@@ -6677,27 +6557,27 @@
       },
       "Booking Holdings IR": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:17",
+        "last_success_at": "2026-12-14 18:58:01",
         "item_count": 21,
-        "attempted_at": "2026-12-13 18:13:17"
+        "attempted_at": "2026-12-14 18:58:01"
       },
       "Expedia Group IR": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:18",
+        "last_success_at": "2026-12-14 18:58:02",
         "item_count": 44,
-        "attempted_at": "2026-12-13 18:13:18"
+        "attempted_at": "2026-12-14 18:58:02"
       },
       "Airbnb IR": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:19",
+        "last_success_at": "2026-12-14 18:58:03",
         "item_count": 9,
-        "attempted_at": "2026-12-13 18:13:19"
+        "attempted_at": "2026-12-14 18:58:03"
       },
       "36氪": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:39",
+        "last_success_at": "2026-12-14 18:59:24",
         "item_count": 1,
-        "attempted_at": "2026-12-13 18:14:39",
+        "attempted_at": "2026-12-14 18:59:24",
         "filter": {
           "raw": 15,
           "kept": 1,
@@ -6709,27 +6589,27 @@
       },
       "Core BKNG Watch": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:12",
-        "item_count": 28,
-        "attempted_at": "2026-12-13 18:13:12"
+        "last_success_at": "2026-12-14 18:57:55",
+        "item_count": 38,
+        "attempted_at": "2026-12-14 18:57:55"
       },
       "Core EXPE Watch": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:13",
+        "last_success_at": "2026-12-14 18:57:56",
         "item_count": 40,
-        "attempted_at": "2026-12-13 18:13:13"
+        "attempted_at": "2026-12-14 18:57:56"
       },
       "Core ABNB Watch": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:14",
+        "last_success_at": "2026-12-14 18:57:57",
         "item_count": 41,
-        "attempted_at": "2026-12-13 18:13:14"
+        "attempted_at": "2026-12-14 18:57:57"
       },
       "披露易·携程": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:31",
+        "last_success_at": "2026-12-14 18:59:14",
         "item_count": 4,
-        "attempted_at": "2026-12-13 18:14:31",
+        "attempted_at": "2026-12-14 18:59:14",
         "filter": {
           "raw": 4,
           "kept": 4,
@@ -6739,9 +6619,9 @@
       },
       "披露易·同程": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:33",
+        "last_success_at": "2026-12-14 18:59:18",
         "item_count": 5,
-        "attempted_at": "2026-12-13 18:14:33",
+        "attempted_at": "2026-12-14 18:59:18",
         "filter": {
           "raw": 5,
           "kept": 5,
@@ -6751,9 +6631,9 @@
       },
       "披露易·嘀嗒出行": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:36",
+        "last_success_at": "2026-12-14 18:59:21",
         "item_count": 5,
-        "attempted_at": "2026-12-13 18:14:36",
+        "attempted_at": "2026-12-14 18:59:21",
         "filter": {
           "raw": 5,
           "kept": 5,
@@ -6763,9 +6643,9 @@
       },
       "携程 Google News": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:37",
+        "last_success_at": "2026-12-14 18:59:22",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:37",
+        "attempted_at": "2026-12-14 18:59:22",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6775,9 +6655,9 @@
       },
       "同程 Google News": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:37",
+        "last_success_at": "2026-12-14 18:59:22",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:37",
+        "attempted_at": "2026-12-14 18:59:22",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6787,9 +6667,9 @@
       },
       "嘀嗒出行 Google News": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:38",
+        "last_success_at": "2026-12-14 18:59:23",
         "item_count": 11,
-        "attempted_at": "2026-12-13 18:14:38",
+        "attempted_at": "2026-12-14 18:59:23",
         "filter": {
           "raw": 11,
           "kept": 11,
@@ -6799,34 +6679,34 @@
       },
       "SEC EDGAR TCOM": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:12:57",
+        "last_success_at": "2026-12-14 18:57:40",
         "item_count": 73,
-        "attempted_at": "2026-12-13 18:12:57"
+        "attempted_at": "2026-12-14 18:57:40"
       },
       "Trip.com Group IR": {
         "status": "failed",
         "last_success_at": "2026-12-08 16:31:09",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:13:34",
+        "attempted_at": "2026-12-14 18:58:19",
         "error_code": "fetch_failed"
       },
       "同程旅行 IR": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:37",
+        "last_success_at": "2026-12-14 18:58:22",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:13:37"
+        "attempted_at": "2026-12-14 18:58:22"
       },
       "嘀嗒出行 IR": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:13:43",
+        "last_success_at": "2026-12-14 18:58:29",
         "item_count": 2,
-        "attempted_at": "2026-12-13 18:13:43"
+        "attempted_at": "2026-12-14 18:58:29"
       },
       "文旅部·政策法规": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:02",
+        "last_success_at": "2026-12-14 18:58:46",
         "item_count": 11,
-        "attempted_at": "2026-12-13 18:14:02",
+        "attempted_at": "2026-12-14 18:58:46",
         "filter": {
           "raw": 11,
           "kept": 6,
@@ -6839,9 +6719,9 @@
       },
       "文旅部·统计信息": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:06",
+        "last_success_at": "2026-12-14 18:58:47",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:06",
+        "attempted_at": "2026-12-14 18:58:47",
         "filter": {
           "raw": 10,
           "kept": 4,
@@ -6853,9 +6733,9 @@
       },
       "交通运输部·统计数据": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:12",
+        "last_success_at": "2026-12-14 18:58:54",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:12",
+        "attempted_at": "2026-12-14 18:58:54",
         "filter": {
           "raw": 10,
           "kept": 10,
@@ -6865,9 +6745,9 @@
       },
       "交通运输部·政府信息公开": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:19",
+        "last_success_at": "2026-12-14 18:58:58",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:19",
+        "attempted_at": "2026-12-14 18:58:58",
         "filter": {
           "raw": 10,
           "kept": 5,
@@ -6880,9 +6760,9 @@
       },
       "中国民用航空局": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:24",
+        "last_success_at": "2026-12-14 18:59:06",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:24",
+        "attempted_at": "2026-12-14 18:59:06",
         "filter": {
           "raw": 10,
           "kept": 0,
@@ -6894,9 +6774,9 @@
       },
       "中国民用航空局·统计数据": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:25",
+        "last_success_at": "2026-12-14 18:59:08",
         "item_count": 10,
-        "attempted_at": "2026-12-13 18:14:25",
+        "attempted_at": "2026-12-14 18:59:08",
         "filter": {
           "raw": 10,
           "kept": 10,
@@ -6906,9 +6786,9 @@
       },
       "中国旅游报": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:40",
+        "last_success_at": "2026-12-14 18:59:25",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:40",
+        "attempted_at": "2026-12-14 18:59:25",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6918,9 +6798,9 @@
       },
       "品橙旅游": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:41",
+        "last_success_at": "2026-12-14 18:59:26",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:41",
+        "attempted_at": "2026-12-14 18:59:26",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6930,9 +6810,9 @@
       },
       "旅界": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:41",
+        "last_success_at": "2026-12-14 18:59:27",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:41",
+        "attempted_at": "2026-12-14 18:59:27",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6942,9 +6822,9 @@
       },
       "Reuters 中国旅游": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:42",
+        "last_success_at": "2026-12-14 18:59:27",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:14:42",
+        "attempted_at": "2026-12-14 18:59:27",
         "filter": {
           "raw": 0,
           "kept": 0,
@@ -6954,9 +6834,9 @@
       },
       "Bloomberg 中国旅游": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:43",
+        "last_success_at": "2026-12-14 18:59:28",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:14:43",
+        "attempted_at": "2026-12-14 18:59:28",
         "filter": {
           "raw": 0,
           "kept": 0,
@@ -6966,21 +6846,21 @@
       },
       "财新": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:44",
-        "item_count": 0,
-        "attempted_at": "2026-12-13 18:14:44",
+        "last_success_at": "2026-12-14 18:59:29",
+        "item_count": 1,
+        "attempted_at": "2026-12-14 18:59:29",
         "filter": {
-          "raw": 0,
-          "kept": 0,
+          "raw": 1,
+          "kept": 1,
           "rejected": 0,
           "reasons": {}
         }
       },
       "第一财经": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:44",
+        "last_success_at": "2026-12-14 18:59:30",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:44",
+        "attempted_at": "2026-12-14 18:59:30",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -6990,9 +6870,9 @@
       },
       "证券时报": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:45",
+        "last_success_at": "2026-12-14 18:59:31",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:45",
+        "attempted_at": "2026-12-14 18:59:31",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7002,9 +6882,9 @@
       },
       "上海证券报": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:46",
+        "last_success_at": "2026-12-14 18:59:31",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:14:46",
+        "attempted_at": "2026-12-14 18:59:31",
         "filter": {
           "raw": 0,
           "kept": 0,
@@ -7014,9 +6894,9 @@
       },
       "21世纪经济报道": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:46",
+        "last_success_at": "2026-12-14 18:59:32",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:46",
+        "attempted_at": "2026-12-14 18:59:32",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7026,9 +6906,9 @@
       },
       "界面新闻": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:47",
+        "last_success_at": "2026-12-14 18:59:33",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:47",
+        "attempted_at": "2026-12-14 18:59:33",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7038,9 +6918,9 @@
       },
       "澎湃新闻": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:48",
+        "last_success_at": "2026-12-14 18:59:34",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:48",
+        "attempted_at": "2026-12-14 18:59:34",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7050,9 +6930,9 @@
       },
       "国内 OTA 渠道检索": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:49",
+        "last_success_at": "2026-12-14 18:59:34",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:49",
+        "attempted_at": "2026-12-14 18:59:34",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7062,9 +6942,9 @@
       },
       "国内航空分销检索": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:50",
+        "last_success_at": "2026-12-14 18:59:35",
         "item_count": 15,
-        "attempted_at": "2026-12-13 18:14:50",
+        "attempted_at": "2026-12-14 18:59:35",
         "filter": {
           "raw": 15,
           "kept": 15,
@@ -7074,9 +6954,9 @@
       },
       "国内旅游科技监管检索": {
         "status": "success",
-        "last_success_at": "2026-12-13 18:14:50",
+        "last_success_at": "2026-12-14 18:59:36",
         "item_count": 0,
-        "attempted_at": "2026-12-13 18:14:50",
+        "attempted_at": "2026-12-14 18:59:36",
         "filter": {
           "raw": 0,
           "kept": 0,
